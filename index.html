@@ -166,6 +166,7 @@ button,input{font:inherit;color:inherit}
 .news .meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:7px}
 .badge{font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:3px 7px;border-radius:6px;background:var(--soft);color:var(--ink2)}
 .badge.cartera{background:var(--blue-soft);color:var(--blue)}
+.badge.cuentas{background:#efe9f7;color:#5c4d7d}
 .news .when{font-size:12px;color:var(--mute);margin-left:auto;font-weight:600}
 .news h3{font-size:15.5px;line-height:1.35;margin:0 0 6px;font-weight:750;letter-spacing:-.1px}
 .news p{font-size:14px;line-height:1.55;color:var(--ink2);margin:0}
@@ -904,9 +905,10 @@ function vMercado(){
   <div class="note">Tocá cualquier fila para ver su gráfico. Wall Street se actualiza con el mercado abierto (11:30 a 18 h); cripto las 24 h; dólar de DolarApi.</div>`;
 }
 
-const COVC={IBIT:['#f7931a','#b35c00'],BTC:['#f7931a','#b35c00'],ETH:['#627eea','#3346a8'],BNB:['#f3ba2f','#b8860b'],NVDA:['#3f8f1f','#1f5c0c'],META:['#2a78d6','#0d2c57'],ORCL:['#c74634','#7a2016'],SNDK:['#d6262f','#7a0f14'],AVGO:['#cc092f','#6e0418'],MU:['#1d5fa8','#0b2f5c'],GOOG:['#4285f4','#1a56c4'],
+const COVC={TASAS:['#3d5a80','#1b2a41'],BONOS:['#3d5a80','#1b2a41'],'CRÉDITO':['#5c4d7d','#2e2440'],EMERGENTES:['#2a9d8f','#14524a'],'PETRÓLEO':['#4a4a4a','#1c1c1c'],LIBRA:['#7b2cbf','#3c096c'],ORO:['#d4a017','#8a6a00'],URANIO:['#5f8f2f','#2f4f12'],CHIPS:['#1d5fa8','#0b2f5c'],LATAM:['#e07a1f','#8a3f00'],FONDOS:['#6c757d','#343a40'],CUENTAS:['#3d5a80','#1b2a41'],IBIT:['#f7931a','#b35c00'],BTC:['#f7931a','#b35c00'],ETH:['#627eea','#3346a8'],BNB:['#f3ba2f','#b8860b'],NVDA:['#3f8f1f','#1f5c0c'],META:['#2a78d6','#0d2c57'],ORCL:['#c74634','#7a2016'],SNDK:['#d6262f','#7a0f14'],AVGO:['#cc092f','#6e0418'],MU:['#1d5fa8','#0b2f5c'],GOOG:['#4285f4','#1a56c4'],
   FED:['#0d2c57','#06152b'],MERVAL:['#4aa3df','#1d5f8f'],IBOV:['#1f9d55','#0b5a2e'],'S&P 500':['#3b4a6b','#1a2238'],MERCADO:['#4a5366','#1d2438']};
 function coverKey(i){
+  if(i.tipo==='cuentas') return String(i.tema||'CUENTAS').toUpperCase();
   if((i.tickers||[]).length) return i.tickers[0];
   const t=String(i.titulo||'');
   if(/\bFed\b|tasa/i.test(t)) return 'FED'; if(/Merval|Argentin/i.test(t)) return 'MERVAL'; if(/Brasil|Ibovespa/i.test(t)) return 'IBOV'; if(/Wall Street|S&P/i.test(t)) return 'S&P 500';
@@ -921,18 +923,18 @@ function cover(i, big){
 function srcLink(i){ return i.url&&/^https:\/\//.test(i.url)? `<a class="src" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">Leer en ${esc(i.fuente||'la fuente')} ↗</a>` : ''; }
 function newsItem(i){
   return `<div class="nrow" data-open="1">${cover(i,false)}
-    <div class="nb"><div class="nmeta"><span class="badge ${esc(i.tipo)}">${i.tipo==='cartera'?(i.tickers||[])[0]||'Cartera':'Mercado'}</span><span class="when num">${fds(i.fecha)}</span></div>
+    <div class="nb"><div class="nmeta"><span class="badge ${esc(i.tipo)}">${i.tipo==='cartera'?(i.tickers||[])[0]||'Cartera':i.tipo==='cuentas'?'Cuentas · '+(i.tema||''):'Mercado'}</span><span class="when num">${fds(i.fecha)}</span></div>
     <h3>${esc(i.titulo)}</h3></div>
     <div class="nfull"><p>${esc(i.texto)}</p>${srcLink(i)}</div></div>`;
 }
 function newsHero(i){
   return `<div class="nhero" data-open="1">${cover(i,true)}
-    <div class="nhb"><div class="nmeta"><span class="badge ${esc(i.tipo)}">${i.tipo==='cartera'?'En cartera · '+((i.tickers||[])[0]||''):'Mercado'}</span><span class="when num">${fds(i.fecha)}</span></div>
+    <div class="nhb"><div class="nmeta"><span class="badge ${esc(i.tipo)}">${i.tipo==='cartera'?'En cartera · '+((i.tickers||[])[0]||''):i.tipo==='cuentas'?'Cuentas de la familia · '+(i.tema||''):'Mercado'}</span><span class="when num">${fds(i.fecha)}</span></div>
     <h3>${esc(i.titulo)}</h3><div class="nfull"><p>${esc(i.texto)}</p>${srcLink(i)}</div><div class="more">Tocá para leer más</div></div></div>`;
 }
 function vNoticias(){
   const n=S.noticias; if(!n) return `<div class="card empty">Todavía no hay noticias cargadas.</div>`;
-  const filtros=[['todas','Todas'],['cartera','Nuestra cartera'],['mercado','Mercado'],['agenda','Agenda'],['ideas','Para mirar']];
+  const filtros=[['todas','Todas'],['cartera','Nuestras acciones'],['cuentas','Cuentas familia'],['mercado','Mercado'],['agenda','Agenda'],['ideas','Para mirar']];
   const f=S.nf;
   const items=(n.items||[]).filter(i=>f==='todas'||i.tipo===f).sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));
   const hoy=new Date().toISOString().slice(0,10);
@@ -1252,7 +1254,7 @@ function startLive(){ if(liveTimer) return; liveCycle(true); liveTimer=setInterv
   document.addEventListener('visibilitychange',()=>{ if(!document.hidden) liveCycle(true); }); }
 
 /* ---------- actualización automática de la app ---------- */
-const APP_VERSION='20261125151608';
+const APP_VERSION='20261129030331';
 async function checkVersion(){
   try{ const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'}); if(!r.ok) return; const j=await r.json();
     if(j.v && j.v!==APP_VERSION){ const u=new URL(location.href); if(u.searchParams.get('v')===j.v) return; u.searchParams.set('v', j.v); location.replace(u.toString()); }
