@@ -1,0 +1,43 @@
+name: Datos de mercado
+
+on:
+  schedule:
+    - cron: "30 10 * * 1-6"   # 07:30 Buenos Aires, antes de la tarea de noticias
+    - cron: "30 22 * * 1-5"   # 19:30 Buenos Aires, después del cierre
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos-mercado
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bajar datos y actualizar valuacion.json
+        env:
+          FINNHUB_TOKEN: ${{ secrets.FINNHUB_TOKEN }}
+        run: python .github/scripts/datos.py
+      - name: Guardar cambios
+        run: |
+          python -m json.tool valuacion.json > /dev/null
+          if git diff --quiet valuacion.json; then
+            echo "Sin cambios"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+          git add valuacion.json
+          git commit -m "Datos de mercado al $(TZ=America/Argentina/Buenos_Aires date +%d/%m)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
