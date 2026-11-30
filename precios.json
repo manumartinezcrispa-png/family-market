@@ -1,14 +1,14 @@
 {
- "fecha": "2026-11-25",
- "fuente": "Cierres del 25/11 (GOOG, META e IBIT con el cierre del 24/11)",
+ "fecha": "2026-11-27",
+ "fuente": "Cierres del 27/11 (META e IBIT con el cierre del 24/11)",
  "precios": {
   "IBIT": 33.76,
-  "MU": 601.25,
-  "GOOG": 276.58,
-  "ORCL": 103.88,
+  "MU": 646.95,
+  "GOOG": 272.44,
+  "ORCL": 107.13,
   "META": 589.82,
-  "SNDK": 73.61,
-  "AVGO": 300.86,
-  "NVDA": 149.3
+  "SNDK": 85.36,
+  "AVGO": 312.34,
+  "NVDA": 150.49
  }
 }
