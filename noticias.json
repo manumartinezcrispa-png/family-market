@@ -1,152 +1,176 @@
 {
- "actualizado": "2026-11-30T08:30:00-03:00",
- "resumen": "Wall Street cerró su mejor semana desde abril de 2025 con el rebote de chips y memorias, y los futuros siguen arriba hoy. La Fed entra en silencio con la suba del 9/12 descontada, Bitcoin cierra su peor noviembre desde 2018 y el riesgo país argentino bajó de 1.000.",
+ "actualizado": "2026-12-01T08:30:00-03:00",
+ "resumen": "Wall Street cerró el lunes en alza, con Alphabet saltando 7% y las memorias rebotando, aunque noviembre terminó en rojo. Bitcoin cerró su peor mes desde 2022 con salidas récord de los ETF y la Fed se encamina a subir la tasa el 9/12.",
  "items": [
   {
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-01",
    "tipo": "cartera",
    "tickers": [
     "NVDA"
    ],
-   "titulo": "Nvidia, en baja antes de la semana de Huang en el Congreso",
-   "texto": "Los futuros de Wall Street suben en el último día de noviembre, pero Nvidia retrocede en la previa. Jensen Huang declara el martes a puertas cerradas ante la Cámara de Representantes y el jueves 3/12 en una audiencia pública del Senado, por la supuesta desviación de chips a China. El viernes la acción había cerrado en US$ 150,49 (+0,8%).",
-   "fuente": "Forbes",
-   "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"
+   "titulo": "Huang declara hoy en la Cámara; Nvidia subió 1,4%",
+   "texto": "Jensen Huang, que dejó la conducción de Nvidia en noviembre, da hoy una entrevista a puertas cerradas ante tres comisiones de la Cámara de Representantes por los chips que llegaron a China; mañana le toca al abogado general de la empresa. El Senado le pidió que declare el jueves 3/12, aunque todavía no está confirmado. El lunes la acción cerró en US$ 152,55.",
+   "fuente": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-huang-faces-3-house-panels-dec-1-20-days-after-nvidia-exit/"
   },
   {
    "fecha": "2026-11-30",
    "tipo": "cartera",
    "tickers": [
-    "IBIT"
+    "GOOG"
    ],
-   "titulo": "Bitcoin cierra su peor noviembre desde 2018",
-   "texto": "Bitcoin pierde cerca de 23% en el mes y se mueve alrededor de US$ 60.000, con el sentimiento del mercado en \"miedo extremo\". Los analistas advierten que para un rebote en diciembre hacen falta compras al contado que todavía no aparecen.",
-   "fuente": "FinScans",
-   "url": "https://finscans.com/news/2026/11/30/bitcoin-slips-23-in-november-marking-worst-monthly"
+   "titulo": "Alphabet saltó 7,35% con la vuelta a las grandes de IA",
+   "texto": "Las acciones de Alphabet cerraron en US$ 295,16 (clase A) con un volumen que duplicó el promedio, en una rotación de los inversores de vuelta hacia las grandes tecnológicas ligadas a la IA. El 25/11 había tocado su mínimo de 52 semanas.",
+   "fuente": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/",
+   "imagen": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbead1e33b915a320977b10aec29937933f19267b-1290x860.jpg&w=1200&op=resize"
   },
   {
-   "fecha": "2026-11-27",
-   "tipo": "mercado",
-   "tickers": [],
-   "titulo": "Wall Street: mejor semana del S&P 500 desde abril de 2025",
-   "texto": "En la rueda corta de Black Friday el S&P 500 subió 1,6% y cerró su mejor semana desde abril de 2025. Subieron todos los sectores, con los fabricantes de chips a la cabeza, en un rebote de las acciones ligadas a la IA.",
-   "fuente": "N環球",
-   "url": "https://nglobenews.com/en/article/us-stocks-black-friday-close-best-week-2026-11-27"
-  },
-  {
-   "fecha": "2026-11-27",
+   "fecha": "2026-11-30",
    "tipo": "cartera",
    "tickers": [
     "MU",
     "SNDK"
    ],
-   "titulo": "Memorias en alza: Sandisk saltó 16% y Micron 7,6%",
-   "texto": "Sandisk cerró en US$ 85,36 y Micron en US$ 646,95, en un fuerte rebote de las empresas de memoria. Aun así, noviembre fue muy malo para las dos: Micron perdió cerca de 27% en el mes y Sandisk alrededor de 41%. Micron presenta balance el 17/12.",
-   "fuente": "The Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-sandisk-surges-16-as-memory-stocks-rebound-from-ai-driven-selloff/"
+   "titulo": "Memorias, segundo día de rebote: Micron +6,7% y Sandisk +5,2%",
+   "texto": "Micron cerró en US$ 690,46 y Sandisk en US$ 89,83. Aun así, Sandisk terminó noviembre con una caída de 38%. Esta semana las dos hablan en la conferencia de tecnología de UBS: Micron el martes y Sandisk el miércoles.",
+   "fuente": "FinanceFeeds",
+   "url": "https://financefeeds.com/micron-mu-stock-690-tuesday-ubs-fireside-chat-marvell-results-tonight-bull-721-bear-647/"
   },
   {
-   "fecha": "2026-11-27",
+   "fecha": "2026-11-30",
    "tipo": "cartera",
    "tickers": [
-    "AVGO",
+    "AVGO"
+   ],
+   "titulo": "Broadcom sube 3,8%: Morgan Stanley la prefiere sobre Nvidia",
+   "texto": "Broadcom cerró en US$ 324,30 después de que Morgan Stanley la eligiera como su acción favorita de semiconductores, con un precio objetivo de US$ 505. La empresa presenta su balance anual el 9/12 y todavía cotiza 34% debajo de su máximo.",
+   "fuente": "JKN",
+   "url": "https://news.jkn.co.kr/editions/english/post/1135825",
+   "imagen": "https://images.jkn.co.kr/data/images/full/113/68/1136867.jpg?v=1796075240&width=1200&height=630"
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "cartera",
+   "tickers": [
     "ORCL"
    ],
-   "titulo": "Broadcom sube 3,8% y Oracle 3,1% con el rebote de la IA",
-   "texto": "Broadcom cerró en US$ 312,34 y Oracle en US$ 107,13, unos 8% arriba de su mínimo reciente, aunque sigue el temor por su deuda. Broadcom presenta balance el miércoles 9/12 y Oracle se espera para mediados de diciembre.",
-   "fuente": "Gotrade",
-   "url": "https://www.heygotrade.com/en/news/oracle-orcl-stock-news-november-30-2026/"
+   "titulo": "Oracle sube 3,1% en el último día de su trimestre fiscal",
+   "texto": "Oracle cerró en US$ 110,44, con una suba de US$ 3,31, acompañando el rebote de las empresas de nube e IA. El lunes terminó su segundo trimestre fiscal y el balance se espera para mediados de diciembre.",
+   "fuente": "JournalArta",
+   "url": "https://journalarta.com/en/2026/12/01/oracle-stock-faces-a-test-at-128-38-after-closing-at-110-44/"
   },
   {
-   "fecha": "2026-11-27",
+   "fecha": "2026-11-30",
    "tipo": "cartera",
    "tickers": [
-    "META",
-    "GOOG"
+    "META"
    ],
-   "titulo": "Meta subió 3,5%; Alphabet sigue cerca de su mínimo anual",
-   "texto": "Meta ganó 3,5% el viernes y acumula una recuperación tras el acercamiento con Amazon por el agente Muse. Alphabet, en cambio, cerró en US$ 272,44 y quedó cerca de su mínimo de 52 semanas, presionada por los costos de la IA.",
-   "fuente": "TradingKey",
-   "url": "https://www.tradingkey.com/news/market-movers/262325585-market-movers-meta-20261127"
+   "titulo": "Meta sube pese a recortes de precio objetivo",
+   "texto": "JPMorgan bajó su precio objetivo para Meta de US$ 940 a US$ 775 y Morgan Stanley de US$ 820 a US$ 720, ambos con recomendación positiva, por la fuerte suba de gastos en IA. UBS empezó a cubrirla con un objetivo de US$ 815. La acción cerró el lunes cerca de US$ 633.",
+   "fuente": "WiseVoter",
+   "url": "https://wisevoter.com/world/us/2026/11/30/meta-stock-rises-analysts-cut-price-targets",
+   "imagen": "https://images.highwise.com/stories/454867-1796026820069.jpg"
   },
   {
-   "fecha": "2026-11-29",
-   "tipo": "cuentas",
-   "tickers": [],
-   "tema": "Tasas",
-   "titulo": "La Fed entra en silencio con la suba del 9/12 descontada",
-   "texto": "Los funcionarios de la Fed ya no hablan hasta la reunión y el mercado da por hecha una suba de tasas el 9/12, porque ven que la inflación se extiende. El viernes el rendimiento del Tesoro a 10 años subió a 4,94%. Cuando suben las tasas largas, bajan los precios de los bonos largos.",
-   "fuente": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/11/28/the-fed-enters-its-blackout-period-this-weekend-with-a-december-rate-hike-100-priced-in/"
+   "fecha": "2026-12-01",
+   "tipo": "cartera",
+   "tickers": [
+    "IBIT"
+   ],
+   "titulo": "Bitcoin: peor mes desde 2022 y salidas récord de los ETF",
+   "texto": "Bitcoin perdió más de 23% en noviembre y el lunes tocó US$ 58.405 antes de volver a la zona de US$ 60.500. Los ETF de Bitcoin al contado tuvieron salidas récord de unos US$ 5.780 millones en el mes, y el lunes IBIT fue el que más dinero perdió.",
+   "fuente": "Business Today",
+   "url": "https://www.businesstoday.in/personal-finance/investment/story/bitcoin-loses-350-billion-in-a-month-five-factors-behind-its-worst-sell-off-in-four-years-570504-2026-12-01",
+   "imagen": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b0e9028538cd-the-move-was-unusual-because-it-combined-a-weekly-decline-of-at-least-12-per-cent-with-a-breach-of-t-011518705-16x9.jpg"
   },
   {
-   "fecha": "2026-11-27",
+   "fecha": "2026-11-30",
    "tipo": "mercado",
    "tickers": [],
-   "titulo": "Argentina: el riesgo país perforó los 1.000 puntos",
-   "texto": "Los bonos en dólares rebotaron hasta 4% y el riesgo país cayó a unos 960 puntos, en sintonía con el rally de Brasil. Las acciones, en cambio, cerraron en baja después de tres subas seguidas.",
-   "fuente": "El Cronista",
-   "url": "https://www.cronista.com/finanzas-mercados/el-riesgo-pais-baja-pero-noviembre-los-devolvio-a-la-zona-de-1000-puntos-y-encendio-las-dudas-sobre-2027/"
+   "titulo": "Wall Street sube el lunes, pero noviembre cierra en rojo",
+   "texto": "El Nasdaq ganó 1,45%, el S&P 500 0,65% y el Dow 0,1%, y el índice del miedo (VIX) bajó a 22. Igual, el S&P 500 perdió 3,1% en noviembre y está 6% debajo de su récord de octubre. El viernes sale el dato de empleo.",
+   "fuente": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-6-percent-nasdaq-1-4-percent-vix-falls-to-22-november-30-2026",
+   "imagen": "https://thecompanychronicle.com/assets/stories/stocks-close-sp500-up-0-6-percent-nasdaq-1-4-percent-vix-falls-to-22-november-30-2026.png"
   },
   {
-   "fecha": "2026-11-27",
+   "fecha": "2026-12-01",
+   "tipo": "mercado",
+   "tickers": [
+    "ETH"
+   ],
+   "titulo": "Ethereum vuelve arriba de US$ 1.700 y BNB a US$ 565",
+   "texto": "Tras un noviembre durísimo, las cripto arrancan diciembre con un leve rebote: Ethereum sube más de 3% en el día y supera los US$ 1.700, y BNB avanza 2,4% hasta US$ 565. El valor total del mercado cripto ronda los US$ 2,1 billones.",
+   "fuente": "Finwire",
+   "url": "https://finwire.io/news/crypto-news/bitcoin-taps-61k-after-brutal-november-zec-jumps-12-market-watch",
+   "imagen": "https://finwire.io/api/v1/images/276"
+  },
+  {
+   "fecha": "2026-11-30",
    "tipo": "mercado",
    "tickers": [],
-   "titulo": "Brasil: el dólar se desplomó 4% a R$ 5,51",
-   "texto": "El real tuvo una semana excepcional: el dólar cayó 7% en cinco días por el \"efecto Trabuco\", tras su designación como ministro de Hacienda. El Ibovespa cerró el viernes casi sin cambios, pero tuvo su mejor semana desde la primera vuelta electoral.",
-   "fuente": "Suno",
-   "url": "https://www.suno.com.br/noticias/ibovespa-hoje-27-novembro-trabuco-dolar-queda/"
-  },
-  {
-   "fecha": "2026-11-27",
-   "tipo": "cuentas",
-   "tickers": [],
-   "tema": "Emergentes",
-   "titulo": "Brasil: bajan las tasas con un banquero en Hacienda",
-   "texto": "Las tasas de interés de Brasil cayeron después de que Lula eligiera a Luiz Carlos Trabuco como ministro de Hacienda, un nombre bien visto por el mercado. El alivio también se contagió a otros emergentes de la región. Cuando baja el riesgo de un país, suben los precios de sus bonos y de los fondos de deuda emergente.",
-   "fuente": "The Rio Times",
-   "url": "https://www.riotimesonline.com/brazil-interest-rates-fall-trabuco-finance-minister/"
+   "titulo": "Argentina: el riesgo país volvió a 993 puntos",
+   "texto": "El riesgo país subió 33 puntos y cortó tres bajas seguidas, aunque el Merval ganó 2,2% y el Banco Central compró US$ 112 millones. El 15/12 se conocen la inflación de noviembre y vencimientos de deuda en pesos importantes.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/01/riesgo-pais-al-alza-la-argentina-arranca-diciembre-con-la-deuda-bajo-presion-y-la-incertidumbre-electoral-latente/",
+   "imagen": "https://www.infobae.com/resizer/v2/T5C2QSS235HFJOR2DGWRADWYKA.jpg?auth=ddee2ed5c07d5ae4ff361203e7e20a610d0a70dec623582f106f310703c3050d&smart=true&width=1200&height=630&quality=85"
   },
   {
    "fecha": "2026-11-30",
    "tipo": "cuentas",
    "tickers": [],
-   "tema": "Petróleo",
-   "titulo": "La OPEP+ posterga a junio sus cuotas de 2027",
-   "texto": "El grupo no publicó las metas de producción para 2027 porque Irak y Kazajistán discuten cómo se mide su capacidad, y por ahora mantiene la producción sin cambios a comienzos de año. El Brent ronda los US$ 95 tras su primera suba semanal de noviembre. Un crudo estable sostiene la caja de las petroleras y la calidad de sus bonos.",
-   "fuente": "MLQ.ai",
-   "url": "https://mlq.ai/news/opec-puts-off-2027-quota-baselines-until-june-as-capacity-row-drags-on/"
+   "tema": "Tasas",
+   "titulo": "Fed: la suba del 9/12 está casi asegurada",
+   "texto": "El mercado da entre 94% y 98% de chances a una suba de 0,25 punto el 9/12, desde el rango actual de 3,75%-4%, después de que la inflación PCE subyacente de octubre llegara a 3,3%. El Tesoro a 10 años cerró noviembre en 4,93% y el de 30 años en 5,31%. Cuando suben las tasas largas, bajan los precios de los bonos largos.",
+   "fuente": "Admirals",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview",
+   "imagen": "https://dynamic-images.admiralmarkets.com/1280x,webp/content-admin-7f77dca8-fb19-e189-3c4d-8489c9972f99.s3.eu-west-2.amazonaws.com/articles-featured-images/01M7SK26DHBFKTPR0YS158EVXH.jpg"
   },
   {
-   "fecha": "2026-11-27",
+   "fecha": "2026-12-01",
    "tipo": "cuentas",
    "tickers": [],
-   "tema": "Oro",
-   "titulo": "El oro rebota 3% y las mineras se recuperan",
-   "texto": "La onza subió 3,1% el viernes a cerca de US$ 3.680 y los futuros cerraron la semana con una suba de 3,5%, con fuerte alza de las mineras. Igual, el metal termina noviembre con una pérdida cercana a 6%. Las mineras suelen moverse más que el propio oro, tanto para arriba como para abajo.",
-   "fuente": "Mugglehead",
-   "url": "https://mugglehead.com/gold-futures-weekly-gain-gold-miners-rally-november-27-2026/"
+   "tema": "Petróleo",
+   "titulo": "Petróleo: el crudo afloja y la OPEP+ no logra acuerdo",
+   "texto": "El WTI arranca diciembre cerca de US$ 82 y el Brent ronda los US$ 95, después de que la OPEP+ no lograra acordar la revisión de capacidad de producción por un reclamo de Irak. La Agencia Internacional de Energía prevé sobreoferta de crudo desde fin de año. Un crudo más barato reduce los ingresos de las petroleras, aunque con estos precios su capacidad de pagar deuda sigue firme.",
+   "fuente": "Tradingpedia",
+   "url": "https://www.tradingpedia.com/2026/12/01/wti-slips-as-supply-outlook-shifts-and-opec-talks-stall/"
   },
   {
    "fecha": "2026-11-26",
-   "tipo": "mercado",
-   "tickers": [
-    "BNB"
-   ],
-   "titulo": "BNB Chain presenta una red nueva de más de 100.000 TPS",
-   "texto": "La red de Binance anunció una nueva blockchain de capa 1 que apunta a procesar más de 100.000 transacciones por segundo, y el precio de BNB reaccionó en alza. Igual, sigue presionado junto con el resto de las criptomonedas.",
-   "fuente": "The Coin Republic",
-   "url": "https://www.thecoinrepublic.com/2026/11/26/bnb-price-surges-as-bnb-chain-unveils-new-layer-1-blockchain-targeting-over-1000/"
+   "tipo": "cuentas",
+   "tickers": [],
+   "tema": "Libra",
+   "titulo": "Banco de Inglaterra: crece la chance de suba el 17/12",
+   "texto": "El mercado asigna cerca de 80% de probabilidad a que el Banco de Inglaterra suba la tasa en su reunión del 17/12. La libra se sostiene apenas arriba de 1,31 dólares. Cuando el banco central sube la tasa, los bonos del Reino Unido tienden a bajar de precio, aunque la libra suele fortalecerse.",
+   "fuente": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-steadies-above-13100-as-boe-policymakers-leave-december-hike-on-the-table-202611260135"
+  },
+  {
+   "fecha": "2026-11-24",
+   "tipo": "cuentas",
+   "tickers": [],
+   "tema": "Crédito",
+   "titulo": "High yield: los spreads superan 350 puntos",
+   "texto": "El spread de los bonos corporativos de alto rendimiento de EE.UU. llegó a 376 puntos básicos el 20/11, contra 266 en septiembre. El daño se concentra en los bonos de peor calificación (CCC), mientras que los BB y B siguen lejos de sus peores niveles. Cuando se amplían los spreads, bajan los precios de los bonos corporativos, sobre todo los de menor calificación.",
+   "fuente": "Korea Invest Insights",
+   "url": "https://koreainvestinsights.substack.com/p/high-yield-crossed-350bp-the-damage",
+   "imagen": "https://substackcdn.com/image/fetch/$s_!u5Zb!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9f0f5da-40c2-4f56-ad2a-d74852b5a2b4_1200x630.png"
   }
  ],
  "agenda": [
   {
    "fecha": "2026-12-01",
-   "evento": "Jensen Huang declara a puertas cerradas en la Cámara (NVDA); balance de Marvell"
+   "evento": "Jensen Huang declara a puertas cerradas en la Cámara (NVDA); Micron habla en la conferencia de UBS (MU); balance de Marvell"
+  },
+  {
+   "fecha": "2026-12-02",
+   "evento": "Sandisk habla en la conferencia de UBS (SNDK)"
   },
   {
    "fecha": "2026-12-03",
-   "evento": "Audiencia pública de Jensen Huang en el Senado (NVDA)"
+   "evento": "El Senado pidió a Jensen Huang que declare (NVDA), a confirmar"
   },
   {
    "fecha": "2026-12-04",
@@ -167,6 +191,10 @@
   {
    "fecha": "2026-12-14",
    "evento": "Balance de Oracle (ORCL), fecha estimada a confirmar"
+  },
+  {
+   "fecha": "2026-12-15",
+   "evento": "Argentina: inflación de noviembre"
   },
   {
    "fecha": "2026-12-17",
@@ -192,15 +220,15 @@
  "ideas": [
   {
    "titulo": "Tasas: semana de empleo antes de la Fed",
-   "texto": "La suba del 9/12 ya está descontada y el Tesoro a 10 años está en 4,94%. El dato de empleo del viernes 4/12 (se esperan entre 80.000 y 100.000 puestos y desempleo de 4,1%) y el CPI del 10/12 van a definir si el mercado espera más subas en enero, lo que pesa sobre los bonos largos."
+   "texto": "La suba del 9/12 ya está descontada; el Tesoro a 10 años está en 4,93% y el de 30 años en 5,31%. El empleo del viernes 4/12 (se esperan unos 90.000 puestos, contra 165.000 del mes anterior) y el CPI del 10/12 van a mostrar si el mercado empieza a esperar otra suba en el primer trimestre, algo que pesaría sobre los bonos largos."
   },
   {
-   "titulo": "Chips: rebote fuerte tras un noviembre durísimo",
-   "texto": "Micron perdió cerca de 27% y Sandisk alrededor de 41% en el mes, pese al salto del viernes. Esta semana se suman las declaraciones de Huang en el Congreso (1/12 y 3/12), y en diciembre los balances de Broadcom (9/12), Oracle (~14/12) y Micron (17/12)."
+   "titulo": "Chips: diciembre trae balances clave",
+   "texto": "Las memorias y Broadcom rebotan fuerte tras un noviembre muy malo (Sandisk perdió 38% en el mes). Los próximos datos llegan con los balances de Broadcom (9/12), Oracle (~14/12) y Micron (17/12), además de las declaraciones de Huang en el Congreso."
   },
   {
-   "titulo": "Bitcoin: ¿piso o pausa?",
-   "texto": "Bitcoin cierra noviembre con una caída de 23%, la peor desde 2018, y lleva varias semanas seguidas en rojo. Para ver un cambio de tendencia, los analistas miran si vuelven las compras al contado y los flujos de los ETF como IBIT."
+   "titulo": "Bitcoin: mirar el flujo de los ETF",
+   "texto": "Los ETF de Bitcoin al contado perdieron unos US$ 5.780 millones en noviembre, un récord, y Bitcoin ronda los US$ 60.000. Una señal de cambio sería que se frenen las salidas diarias de fondos como IBIT."
   }
  ]
 }
