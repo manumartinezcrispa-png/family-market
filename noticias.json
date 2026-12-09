@@ -1,111 +1,122 @@
 {
- "actualizado": "2026-12-08T08:20:00-03:00",
- "resumen": "Lunes flojo: el S&P 500 cayó 1% con Nvidia en -5,7% por su informe atrasado y Micron en -6,7% por una rebaja de Bernstein, mientras Meta subió 4%. Bitcoin rebotó a unos US$ 47.800 y todo queda a la espera de la Fed, que el miércoles 9/12 subiría la tasa a 4%-4,25%.",
+ "actualizado": "2026-12-09T08:20:00-03:00",
+ "resumen": "Wall Street rebotó el martes (S&P 500 +0,5%) con Microsoft en +4%, aunque Nvidia hiló su quinta baja. Hoy la Fed subiría la tasa a 4%-4,25%, vence el plazo del informe de Nvidia y Broadcom presenta balance; Bitcoin se sostiene cerca de US$ 47.500.",
  "items": [
   {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
+   "tipo": "cuentas",
+   "tickers": [],
+   "tema": "Tasas",
+   "titulo": "Hoy decide la Fed: se da por hecha una suba a 4%-4,25%",
+   "texto": "El mercado asigna cerca de 95% de chances a que la Fed suba hoy la tasa 0,25 punto, desde 3,75%-4%; el anuncio es a las 16 h de Argentina y después habla Kevin Warsh. El Tesoro a 10 años cerró el martes en 5,01% y el de 30 años en 5,38%, casi sin cambios, y el jueves llega la inflación de noviembre. Si la Fed anticipa más subas, las tasas largas pueden subir y bajar los precios de los bonos largos y las preferidas.",
+   "fuente": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/71013",
+   "imagen": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/5decc665c28cf451d0b1e01154bd524d73f9b58be22670590898a1f747f496e6.webp"
+  },
+  {
+   "fecha": "2026-12-08",
    "tipo": "cartera",
    "tickers": [
     "NVDA"
    ],
-   "titulo": "Nvidia cae 5,7%: atrasa su balance y admite fallas de control",
-   "texto": "Nvidia cerró el lunes en US$ 130,87, cuarta baja seguida. Avisó que presentará tarde su informe trimestral ante la SEC y reconoció debilidades graves en sus controles internos, en medio de la investigación sobre la relación de Jensen Huang con un ex directivo de Megaspeed y posibles violaciones a los controles de exportación; aclaró que no cambian los números ya publicados. El plazo para presentar el informe vence el miércoles 9/12.",
-   "fuente": "Gotrade",
-   "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-8-2026/",
-   "imagen": "https://images.weserv.nl/?url=files-tr8.s3.ap-southeast-1.amazonaws.com%2Fblog-posts%2F9bd5e1b6300736221de987d2%2Ffeature-images%2F6b17728eeab04-feature-image.jpg&w=1200&q=75&we&il"
+   "titulo": "Nvidia hila cinco bajas y hoy vence el plazo de su informe",
+   "texto": "Nvidia cerró el martes en US$ 129,86 (-0,8%), su quinta baja seguida. Hoy a las 19:30 de Argentina vence el plazo para presentar su informe trimestral ante la SEC; si no llega, Nasdaq le enviaría un aviso de incumplimiento y podría trabar sus recompras. El jueves Jensen Huang declara a puertas cerradas ante el Comité de Inteligencia de la Cámara de Representantes.",
+   "fuente": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262341143-nvidia-10-q-deadline-today-nvda-stock-125-87-support-december-9-2026-tradingkey",
+   "imagen": "https://resource.tradingkey.com/cms_uploads/img/20240105/2a336e0c70f95abbab7a77c2c70f8f18.jpg"
   },
   {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
+   "tipo": "cartera",
+   "tickers": [
+    "AVGO"
+   ],
+   "titulo": "Broadcom llega a su balance de hoy en US$ 312",
+   "texto": "Broadcom subió 0,6% a US$ 312,04 antes de presentar resultados hoy después del cierre. La empresa anticipó ventas por unos US$ 34.800 millones, de los cuales US$ 21.700 millones serían de chips para IA, y el mercado espera una ganancia ajustada de US$ 3,83 por acción.",
+   "fuente": "JournalArta",
+   "url": "https://journalarta.com/en/2026/12/09/broadcom-stock-steadies-near-312-a-day-before-its-21-7-billion-ai-revenue-test/",
+   "imagen": "https://journalarta.com/wp-content/uploads/2026/12/bank-28743-ja-discover-1200x675.jpg"
+  },
+  {
+   "fecha": "2026-12-08",
    "tipo": "mercado",
    "tickers": [],
-   "titulo": "Wall Street cae 1% antes de la Fed; el miedo sube",
-   "texto": "El S&P 500 bajó 1% a 7.222 puntos, el Nasdaq 1,5% y el Dow 0,7%, con Tesla en -10% y otra vez los chips en baja. El índice del miedo (VIX) subió a 23,3 y el 10 años del Tesoro quedó en torno a 5%. Ese día además arrancó la operatoria de casi 23 horas, cinco días por semana, en Nasdaq y NYSE.",
-   "fuente": "Vista Partners",
-   "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/",
-   "imagen": "https://vistapglobal.com/wp-content/uploads/2026/12/Gemini_Generated_Image_m7tuubm7tuubm7tu.jpg"
+   "titulo": "Wall Street rebota antes de la Fed; Microsoft sube 4%",
+   "texto": "El S&P 500 subió 0,5% a 7.257 puntos, el Nasdaq 0,8% y el Dow 0,6%, con Microsoft en +4% y Meta en alza. Nvidia siguió floja después de perder más de 16% en cuatro ruedas, y el índice del miedo (VIX) bajó a 21,8.",
+   "fuente": "Reuters vía Free Malaysia Today",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/09/wall-street-indexes-advance-as-tech-rebounds-ahead-of-fed-decision",
+   "imagen": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/04/6abf006d-wall-street.jpg"
   },
   {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "tipo": "cartera",
    "tickers": [
     "MU",
     "SNDK"
    ],
-   "titulo": "Bernstein baja a Micron: -6,7%, y Sandisk se hunde 11%",
-   "texto": "Bernstein dejó de recomendar Micron y recortó su precio objetivo de US$ 1.300 a US$ 760, porque cree que los precios de la memoria tocan techo en 6 a 12 meses. Micron cerró en US$ 678,12 y Sandisk cayó 11,4% a US$ 90,83. Desde el 9/12 Micron puede empezar a recomprar acciones con un programa de US$ 35.000 millones.",
-   "fuente": "Techi",
-   "url": "https://www.techi.com/micron-stock-falls-bernstein-downgrade-35-billion-buyback-december-9/",
-   "imagen": "https://www.techi.com/api/media/file/techi-upload-00351fe7-a37a-40ea-bf13-29f857a443b0-micron-ddr5-server-memory-module-1200x630.jpg"
+   "titulo": "Micron y Sandisk siguen en baja tras la rebaja de Bernstein",
+   "texto": "Micron cayó otro 1,9% a US$ 665,15 y Sandisk 1,4% a US$ 89,60, después del golpe del lunes por la advertencia de Bernstein de que los precios de la memoria podrían tocar techo en 6 a 12 meses. Además se conoció que cinco directivos de Sandisk vendieron acciones la semana pasada. Micron presenta su balance el 17/12.",
+   "fuente": "FinanceFeeds",
+   "url": "https://financefeeds.com/sandisk-sndk-stock-90-wednesday-memory-stocks-into-the-fed-bull-102-bear-85/",
+   "imagen": "https://financefeeds.com/wp-content/uploads/2026/09/sandisk-sndk-stock-price-prediction-2520-bull-1240-bear-nand-0919.jpg"
   },
   {
-   "fecha": "2026-12-07",
-   "tipo": "cartera",
-   "tickers": [
-    "META"
-   ],
-   "titulo": "Meta sube 4% con el lanzamiento de Muse en Europa",
-   "texto": "Meta cerró en US$ 650,60 (+4%) y fue de las pocas tecnológicas en alza. Lanzó en la Unión Europea a Muse, su agente de inteligencia artificial, y Morgan Stanley reiteró su recomendación con un precio objetivo de US$ 720 por el crecimiento de la publicidad.",
-   "fuente": "Tickeron",
-   "url": "https://tickeron.com/blogs/why-is-meta-platforms-meta-stock-up-4-66-today-56985/",
-   "imagen": "https://filestore-public.tickeron.com/files/public/blogs/images/why-is-meta-platforms-meta-stock-up-4-66-today-fbce0d93274c4346a30ad2aa56a95bda.webp"
-  },
-  {
-   "fecha": "2026-12-07",
-   "tipo": "cartera",
-   "tickers": [
-    "AVGO"
-   ],
-   "titulo": "Broadcom cede 2,2% a la espera de su balance del miércoles",
-   "texto": "Broadcom cerró en US$ 310,22 y AMD cayó 5%, arrastradas por Nvidia. El miércoles 9/12, después del cierre, presenta resultados: el mercado mira las ventas de chips para IA y qué dice sobre sus grandes clientes.",
-   "fuente": "The Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/",
-   "imagen": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize"
-  },
-  {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "tipo": "cartera",
    "tickers": [
     "ORCL"
    ],
-   "titulo": "Oracle baja a US$ 94,80 y confirma balance para el 14/12",
-   "texto": "Oracle perdió otro 2,8% y llegó a tocar US$ 92,27 en el día. La empresa confirmó que presenta su trimestre el lunes 14/12 después del cierre; pesan las dudas por su deuda y su dependencia de OpenAI.",
+   "titulo": "Oracle rebota 2,5% pese a recortes de precio objetivo",
+   "texto": "Oracle cerró en US$ 97,18 (+2,5%). Citi bajó su precio objetivo de US$ 330 a US$ 270 por el mayor costo de financiamiento, aunque mantiene la recomendación de compra, y Cantor y RBC también lo recortaron. Presenta su trimestre el lunes 14/12 después del cierre.",
    "fuente": "FinanceFeeds",
-   "url": "https://financefeeds.com/oracle-orcl-stock-95-tuesday-q2-results-set-for-december-14-bull-108-bear-86/",
+   "url": "https://financefeeds.com/oracle-orcl-stock-97-wednesday-fed-decision-five-days-before-q2-results-bull-108-bear-88/",
    "imagen": "https://financefeeds.com/wp-content/uploads/2026/10/oracle-redwood-shores.jpg"
   },
   {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
+   "tipo": "cartera",
+   "tickers": [
+    "META"
+   ],
+   "titulo": "Meta sube a US$ 660 y lanza un modelo de IA más barato",
+   "texto": "Meta ganó 1,5% y cerró en US$ 660,62. Después del cierre presentó Muse Ember 1.1, una versión de su modelo de IA que según la empresa cuesta la mitad por tarea y usa un tercio de los tokens; las comparaciones con la competencia son pruebas internas, no independientes.",
+   "fuente": "JournalArta",
+   "url": "https://journalarta.com/en/2026/12/09/meta-stock-rises-1-5-to-660-62-then-unveils-cheaper-muse-ember-1-1-ai-model/",
+   "imagen": "https://journalarta.com/wp-content/uploads/2026/12/bank-36090-ja-discover-1200x675.jpg"
+  },
+  {
+   "fecha": "2026-12-08",
    "tipo": "cartera",
    "tickers": [
     "IBIT"
    ],
-   "titulo": "Bitcoin rebota a US$ 47.800 tras tocar US$ 43.000",
-   "texto": "Después de caer cerca de 28% en una semana hasta unos US$ 43.000 (llegó a perforar US$ 42.000 el fin de semana), Bitcoin rebotó 9% el lunes. Los ETF de Bitcoin perdieron US$ 1.800 millones en la semana, con un récord de US$ 1.540 millones de salidas en IBIT, que el lunes cayó 2,1%.",
-   "fuente": "FinScans",
-   "url": "https://finscans.com/news/2026/12/07/bitcoin-etf-assets-drop-21-to-56b-amid-18b-weekly-outflow"
+   "titulo": "Bitcoin se sostiene cerca de US$ 47.500",
+   "texto": "Bitcoin rondaba US$ 47.400 el martes, 2% arriba en el día, pero pierde 37% en un mes y casi la mitad en un año. IBIT cerró en US$ 26,85 (-0,4%). Los ETF de Bitcoin tuvieron el lunes su primer día de entradas netas desde el miércoles pasado.",
+   "fuente": "Fortune",
+   "url": "https://fortune.com/article/price-of-bitcoin-12-08-2026/",
+   "imagen": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Bitcoin-Dec-8.jpg?resize=1200,600"
   },
   {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "tipo": "mercado",
    "tickers": [
     "ETH"
    ],
-   "titulo": "Ethereum vuelve a US$ 1.450 tras su piso de 2023",
-   "texto": "Ethereum rondaba US$ 1.456 el lunes a la mañana, 2% arriba en el día, después de bajar a unos US$ 1.313 el fin de semana, su nivel más bajo desde enero de 2023. Igual pierde 35% en un mes y más de la mitad en un año.",
-   "fuente": "Fortune",
-   "url": "https://fortune.com/article/price-of-ethereum-12-07-2026/",
-   "imagen": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-7.jpg?resize=1200,600"
+   "titulo": "Ethereum sigue en US$ 1.450 y pierde 13% en la semana",
+   "texto": "Ether cotizaba en torno a US$ 1.447 el martes, casi sin cambios en el día y 12,9% abajo en siete días. A diferencia de Bitcoin, todavía no logra rebotar con fuerza tras tocar su mínimo desde 2023.",
+   "fuente": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-8-2026"
   },
   {
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "tipo": "cuentas",
    "tickers": [],
-   "tema": "Tasas",
-   "titulo": "La Fed subiría la tasa a 4,00%-4,25% este miércoles",
-   "texto": "La Fed empieza hoy su reunión y el miércoles 9/12 se espera una suba de 0,25 punto, de 3,75%-4% a 4%-4,25%, pese al mal dato de empleo. La clave será si anticipa más subas en 2027; la inflación de octubre fue 3,8%. El Tesoro a 10 años cerró el lunes en 5,01% y el de 30 años en 5,37%. Si la Fed sugiere más subas, las tasas largas pueden subir y bajar los precios de los bonos largos y las preferidas.",
-   "fuente": "JournalArta",
-   "url": "https://journalarta.com/en/2026/12/07/fed-expected-raise-rates-december-2026-hikes-ahead/",
-   "imagen": "https://journalarta.com/wp-content/uploads/2026/12/fed-expected-to-raise-rates-in-december-as-more-hikes-may-fo-alt-ja-discover-1200x675.jpg"
+   "tema": "Libra",
+   "titulo": "Nomura ahora ve tres subas del Banco de Inglaterra",
+   "texto": "Nomura pasó a esperar tres subas de 0,25 punto del Banco de Inglaterra (diciembre, febrero y abril) y lleva la tasa final a 4,75%, desde 4,25%. Argumenta que, si el Reino Unido no acompaña a la Fed y al BCE, la libra se debilitaría y empujaría la inflación. Cuando se esperan más subas de tasas, suelen bajar los precios de los bonos del Reino Unido, aunque la libra tiende a sostenerse.",
+   "fuente": "Investing.com",
+   "url": "https://investing.com/news/forex-news/nomura-raises-bank-of-england-rate-hike-forecast-to-three-93CH-5074505",
+   "imagen": "https://content-media.investing.com/news/LYNXMPEM240V7_1200_L.jpg"
   },
   {
    "fecha": "2026-12-08",
@@ -122,12 +133,12 @@
    "fecha": "2026-12-07",
    "tipo": "cuentas",
    "tickers": [],
-   "tema": "Libra",
-   "titulo": "UBS ahora espera suba del Banco de Inglaterra el 17/12",
-   "texto": "UBS adelantó de febrero a diciembre su pronóstico de una suba de 0,25 punto del Banco de Inglaterra y ve el techo de la tasa en 4,25%; el mercado le da cerca de 86% de chances. Aun así, el bono británico a 30 años bajó a 5,59%, su menor nivel desde el 10/11. Cuando bajan las tasas británicas suben los precios de los bonos del Reino Unido, sobre todo los más largos.",
-   "fuente": "Reuters vía Yahoo Finance",
-   "url": "https://finance.yahoo.com/economy/policy/articles/ubs-sees-bank-england-raising-113314988.html",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/541f9dfd893f0c23d8186ee90083a4241858d22d7ebb5129407876dbe8a1f862/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F9de109b8bdf61b9fa9bb74317fd08e3a.jpg_up.jpg"
+   "tema": "Oro",
+   "titulo": "El oro retrocede a US$ 3.760 antes de la Fed",
+   "texto": "El oro bajó 0,7% a unos US$ 3.762 la onza por toma de ganancias, después de tocar US$ 3.823, su máximo desde el 18/11; la plata cayó 2,9%. El mercado da por hecha la suba de la Fed y ve 65% de chances de otra en enero, mientras el banco central chino sigue comprando oro. Las tasas más altas suelen frenar al oro y a las mineras, aunque la inflación y las compras de bancos centrales lo sostienen.",
+   "fuente": "Khaleej Times (Reuters)",
+   "url": "https://www.khaleejtimes.com/business/gold-retreats-from-over-two-week-high-fed-rate-decision-in-focus",
+   "imagen": "https://imgengine.khaleejtimes.com/khaleejtimes/import/images/eZU_e-oHcF392gXCBBaIkAtaMDU.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,40,3500,2333"
   },
   {
    "fecha": "2026-12-07",
@@ -141,31 +152,17 @@
    "imagen": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/09/GettyImages-1140298849-e1741717160225.jpg?w=1200&h=630&crop=1"
   },
   {
-   "fecha": "2026-12-04",
-   "tipo": "cuentas",
-   "tickers": [],
-   "tema": "Crédito",
-   "titulo": "Bonos basura: los de peor nota ya rinden 18%",
-   "texto": "Los bonos con calificación CCC, los más riesgosos, rinden alrededor de 18% contra 12% a principios de año, y pierden 7,7% en 2026. El estrés se concentra en ese escalón: los BB casi no se movieron y el índice general de alto rendimiento pasó de 6% a 8%. Cuando se amplían los diferenciales, bajan los precios de los bonos de empresas, sobre todo los de menor calificación.",
-   "fuente": "FinScans",
-   "url": "https://finscans.com/news/2026/12/04/ccc-junk-bond-yields-top-18-as-market-stress-widens"
-  },
-  {
    "fecha": "2026-12-07",
    "tipo": "mercado",
    "tickers": [],
    "titulo": "Argentina: el riesgo país vuelve a 950 en un día sin liquidación",
-   "texto": "Con el mercado local casi parado por el feriado puente, el riesgo país subió 27 puntos a 950 y los ADR cayeron en Nueva York (Edenor -4,4%, Supervielle -3,6%). El Merval bajó 1,7% y en el año pierde 33% en dólares. Hoy martes 8/12 es feriado y no hay operaciones locales.",
+   "texto": "Con el mercado local casi parado por el feriado puente, el riesgo país subió 27 puntos a 950 y los ADR cayeron en Nueva York (Edenor -4,4%, Supervielle -3,6%). El Merval bajó 1,7% y en el año pierde 33% en dólares. El martes 8/12 fue feriado y el mercado local vuelve a operar hoy.",
    "fuente": "Infobae",
    "url": "https://www.infobae.com/economia/2026/12/07/las-acciones-de-empresas-argentinas-muestran-mayoria-de-bajas-en-nueva-york-y-sube-el-riesgo-pais/",
    "imagen": "https://www.infobae.com/resizer/v2/AGRXK2ZUTNHE3MNLKHBJ3UYTRI.JPG?auth=b4fca521efb42b459a6ccb70253641c58361f78bb2d0f736756f0db13e2ef920&smart=true&width=1200&height=630&quality=85"
   }
  ],
  "agenda": [
-  {
-   "fecha": "2026-12-08",
-   "evento": "Empieza la reunión de la Fed (dos días)"
-  },
   {
    "fecha": "2026-12-09",
    "evento": "Decisión de tasas de la Fed (16 h de Argentina)"
@@ -183,8 +180,16 @@
    "evento": "Inflación CPI de noviembre en EE.UU."
   },
   {
+   "fecha": "2026-12-10",
+   "evento": "Jensen Huang, de Nvidia (NVDA), declara ante el Congreso"
+  },
+  {
    "fecha": "2026-12-14",
    "evento": "Balance de Oracle (ORCL), después del cierre"
+  },
+  {
+   "fecha": "2026-12-14",
+   "evento": "Alphabet (GOOG) paga su dividendo trimestral"
   },
   {
    "fecha": "2026-12-15",
@@ -221,16 +226,16 @@
  ],
  "ideas": [
   {
-   "titulo": "Tasas: qué dice la Fed sobre 2027",
-   "texto": "La suba a 4%-4,25% del miércoles ya está descontada. Lo que puede mover a los bonos largos es el gráfico de puntos: si muestra una o dos subas más en 2027, el 10 años (5,01%) y el 30 años (5,37%) podrían volver a subir. El CPI del jueves 10/12 es la segunda prueba de la semana."
+   "titulo": "Tasas: la Fed hoy y la inflación el jueves",
+   "texto": "La suba a 4%-4,25% está casi descontada (95%); lo que puede mover a los bonos largos es el gráfico de puntos y el tono de Warsh, con el mercado viendo 65% de chances de otra suba en enero. El 10 años está en 5,01% y el 30 años en 5,38%; el CPI de noviembre del jueves 10/12 es la segunda prueba."
   },
   {
-   "titulo": "Chips: semana de Nvidia, Broadcom y Micron",
-   "texto": "El miércoles vence el plazo de Nvidia para su informe atrasado y Broadcom presenta balance; Micron arranca su recompra de US$ 35.000 millones con la acción 6,7% abajo por la rebaja de Bernstein. Las tres cosas van a marcar si la baja de las tecnológicas sigue o se frena."
+   "titulo": "Reino Unido: ¿una, dos o tres subas?",
+   "texto": "El mercado da cerca de 90% de chances a una suba del Banco de Inglaterra el 17/12 y Nomura ya proyecta tres, hasta 4,75%. Vale seguir cómo reaccionan los bonos británicos largos y la libra, que ronda US$ 1,30."
   },
   {
-   "titulo": "Bancos centrales vs. bonos británicos",
-   "texto": "El mercado ya da cerca de 86% de chances a una suba del Banco de Inglaterra el 17/12, pero el bono británico a 30 años bajó a 5,59%, su menor nivel desde el 10/11. Vale seguir si los próximos datos de inflación británica confirman la suba o si el mercado empieza a dudar."
+   "titulo": "Chips: Broadcom hoy, Micron el 17/12",
+   "texto": "Broadcom tiene que mostrar unos US$ 21.700 millones en ventas de IA, y Nvidia debe presentar hoy su informe atrasado. Micron (-1,9% el martes) cerrará la temporada el 17/12 con la duda de si los precios de la memoria ya tocan techo."
   }
  ]
 }
