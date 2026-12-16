@@ -338,6 +338,28 @@ nav.tabs button.on{color:var(--blue)}
 .plist .row .nm{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.3;font-size:14.5px}
 .plist .row .r{flex:none}
 .row .nm .lvd.est{background:#d97706}
+
+.kp4{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.kp{position:relative;background:var(--card);border-radius:14px;padding:12px 14px 14px;box-shadow:var(--shadow);overflow:hidden}
+.kp small{display:block;font-size:11.5px;font-weight:700;color:var(--ink2);text-transform:uppercase;letter-spacing:.03em}
+.kp b{display:block;font-size:24px;font-weight:800;margin:2px 0}
+.kp span{font-size:12px;color:var(--ink2)}
+.kp i{position:absolute;left:0;bottom:0;height:4px;background:var(--blue);opacity:.55;border-radius:0 3px 0 0}
+.an-hero{display:flex;flex-direction:column;gap:4px}
+.an-hero small{font-size:12px;font-weight:700;color:var(--ink2);text-transform:uppercase;letter-spacing:.03em}
+.an-hero>b{font-size:22px;font-weight:800}
+.an-hero span{font-size:13px;color:var(--ink2)}
+.pb{height:5px;background:var(--soft);border-radius:3px;margin-top:6px;overflow:hidden}
+.pb i{display:block;height:100%;border-radius:3px}
+.pb i.up{background:var(--up)} .pb i.dn{background:var(--dn)} .pb i.nu{background:var(--blue);opacity:.6}
+.an-p.tot .nm{font-weight:800}
+.tl{padding:6px 16px}
+.tli{display:grid;grid-template-columns:86px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line,rgba(0,0,0,.06))}
+.tli:last-child{border-bottom:0}
+.tlf{font-size:12px;font-weight:800;color:var(--blue)}
+.tli b{font-size:14px} .tli p{margin:2px 0 0;font-size:13px;color:var(--ink2);line-height:1.4}
+.notes.ok li::marker{color:var(--up)}
+.sub.wrap{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.35}
 </style>
 </head>
 <body>
@@ -681,7 +703,7 @@ function accReport(id){
   return {id, c, nombre:c.nombre, corto:c.corto, total, cost, dHoy: hasD? dHoy:null, dpHoy: hasD&&total-dHoy? dHoy/(total-dHoy)*100:null,
     dLbl: marketOpen()?'hoy (estimado)':'última rueda (estimado)', live:nLive+nEst>0, est:nEst>0, repShare: total? repV/total*100:0,
     asOf: [nLive?`En vivo ${pr}`:'', nEst?`estimado en vivo ${pe}`:'', nX? `cuotas y bonos exactos al ${fdate(lastF).replace(/\/\d{4}$/,'')}` : `reporte del ${fdate(c.fecha)}`].filter(Boolean).join(' · ').replace(/^./,m=>m.toUpperCase()),
-    res:{lbl:'por precio sobre lo pagado', v:total-cost, p: cost?(total-cost)/cost*100:null}, groups, stats, hist, tabs:['pos','info']};
+    res:{lbl:'por precio sobre lo pagado', v:total-cost, p: cost?(total-cost)/cost*100:null}, groups, stats, hist, tabs: c.analisis? ['pos','analisis','info'] : ['pos','info']};
 }
 function accHermanos(){
   const k=calc(); if(!k) return null; const c=accMeta('hermanos');
@@ -784,6 +806,33 @@ function infoTab(a){
     ${notas.length?`<div class="sec-t"><h2>Notas</h2></div><div class="card"><ul class="notes">${notas.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>`:''}
     ${hist.length?`<div class="sec-t"><h2>Valores registrados</h2></div><div class="card list" style="padding:4px 16px">${hist.map(h=>`<div class="row" style="cursor:default"><div class="mid"><div class="nm num">${new Date(h.t).toLocaleDateString('es-AR',{day:'numeric',month:'short',year:'numeric'})}</div>${h.n?`<div class="sub">${esc(h.n)}</div>`:''}</div><div class="r num"><div class="v">${usd(h.v)}</div></div></div>`).join('')}</div>`:''}`;
 }
+function analisisTab(a){
+  const A=(a.c&&a.c.analisis)||{}; const out=[];
+  const sec=t=>`<div class="sec-t"><h2>${t}</h2></div>`;
+  const k=K=>K||'';
+  if(A.kpis){ const mx=Math.max(...A.kpis.map(x=>x[1]));
+    out.push(`<div class="kp4">${A.kpis.map(([l,v,s])=>`<div class="kp"><small>${esc(l)}</small><b class="num">${usd(v/1000,0).replace(/\s*$/,'')}k</b><span>${esc(s)}</span><i style="width:${(v/mx*100).toFixed(0)}%"></i></div>`).join('')}</div>`); }
+  if(A.inicio){ const d=a.total-A.inicio.valor, p=d/A.inicio.valor*100;
+    out.push(`<div class="card an-hero"><small>Desde ${new Date(A.inicio.fecha+'T12:00:00Z').toLocaleDateString('es-AR',{month:'short',year:'numeric'})} hasta hoy (valor de la app)</small><b class="num ${cls(d)}">${usdS(d)} (${pct(p)})</b>${A.tesoro?`<span>En Letras del Tesoro hoy serían cerca de <b class="num">${usd(A.tesoro)}</b> (aprox.)</span>`:''}</div>`); }
+  if(A.resumen) out.push(sec('En pocas palabras')+`<div class="card"><ul class="notes">${A.resumen.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`);
+  if(A.periodos){ const mx=Math.max(...A.periodos.map(x=>Math.abs(x[2])));
+    out.push(sec('Por etapas')+`<div class="card list" style="padding:4px 16px">${A.periodos.map(([p,q,v,pc],i)=>`<div class="row an-p ${i===A.periodos.length-1?'tot':''}" style="cursor:default"><div class="mid"><div class="nm">${esc(p)}</div><div class="sub">${esc(q)}</div><div class="pb"><i class="${v<0?'dn':'up'}" style="width:${(Math.abs(v)/mx*100).toFixed(0)}%"></i></div></div><div class="r num"><div class="v ${cls(v)}">${usdS(v)}</div><span class="chip ${cls(pc)}">${pct(pc)}</span></div></div>`).join('')}</div>`); }
+  if(A.hitos) out.push(sec('Qué pasó')+`<div class="card tl">${A.hitos.map(([f,t,x])=>`<div class="tli"><div class="tlf">${esc(f)}</div><div><b>${esc(t)}</b><p>${esc(x)}</p></div></div>`).join('')}</div>`);
+  if(A.tipos){ const mx=Math.max(...A.tipos.map(x=>x[1]));
+    out.push(sec('Hoy, contra lo que se pagó')+`<div class="card list" style="padding:4px 16px">${A.tipos.map(([n,v,pl,pc])=>`<div class="row" style="cursor:default"><div class="mid"><div class="nm">${esc(n)}</div><div class="sub num">${usd(v)}</div><div class="pb"><i class="nu" style="width:${(v/mx*100).toFixed(0)}%"></i></div></div><div class="r num">${pl!=null?`<div class="v ${cls(pl)}">${usdS(pl)}</div><span class="chip ${cls(pc)}">${pct(pc)}</span>`:'<div class="v" style="color:var(--ink3,#888)">—</div>'}</div></div>`).join('')}
+      ${A.tiposTotal?`<div class="row an-p tot" style="cursor:default"><div class="mid"><div class="nm">Total</div><div class="sub num">${usd(A.tiposTotal[0])}</div></div><div class="r num"><div class="v ${cls(A.tiposTotal[1])}">${usdS(A.tiposTotal[1])}</div></div></div>`:''}</div>${A.tiposNota?`<div class="note">${esc(A.tiposNota)}</div>`:''}`); }
+  if(A.peores) out.push(sec('Lo que más pierde hoy')+`<div class="card"><ul class="notes">${A.peores.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`);
+  if(A.costos) out.push(sec('Cuánto costó administrarla')+`<div class="card list" style="padding:4px 16px">${A.costos.map(([n,v,x])=>`<div class="row" style="cursor:default"><div class="mid"><div class="nm">${esc(n)}</div><div class="sub">${esc(x)}</div></div><div class="r num"><div class="v">${usd(v)}</div></div></div>`).join('')}
+    ${A.costosTotal?`<div class="row an-p tot" style="cursor:default"><div class="mid"><div class="nm">Total en 2 años</div><div class="sub">${esc(A.costosTotal[1])}</div></div><div class="r num"><div class="v dn">${usd(A.costosTotal[0])}</div></div></div>`:''}</div>${A.costosNota?`<div class="note">${esc(A.costosNota)}</div>`:''}`);
+  if(A.extracciones){ const t=A.extracciones.reduce((s,x)=>s+x[1],0);
+    out.push(sec('Retiros de la cuenta')+`<div class="card list" style="padding:4px 16px">${A.extracciones.map(([f,v,x])=>`<div class="row" style="cursor:default"><div class="mid"><div class="nm num">${new Date(f+'T12:00:00Z').toLocaleDateString('es-AR',{day:'numeric',month:'short',year:'numeric'})}</div><div class="sub">${esc(x)}</div></div><div class="r num"><div class="v">${usd(v)}</div></div></div>`).join('')}
+    <div class="row an-p tot" style="cursor:default"><div class="mid"><div class="nm">Total</div><div class="sub">más US$ 105 de transferencias</div></div><div class="r num"><div class="v">${usd(t)}</div></div></div></div>${A.extraccionesNota?`<div class="note">${esc(A.extraccionesNota)}</div>`:''}`); }
+  if(A.riesgo) out.push(sec('Lo que no va con una cuenta conservadora')+`<div class="card list" style="padding:4px 16px">${A.riesgo.map(([t,x])=>`<div class="row" style="cursor:default"><div class="tk" style="background:#fde8e6;color:#c0392b">!</div><div class="mid"><div class="nm">${esc(t)}</div><div class="sub wrap">${esc(x)}</div></div></div>`).join('')}</div>`);
+  if(A.perdidas) out.push(sec('Pérdidas con nombre')+`<div class="card"><ul class="notes">${A.perdidas.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`);
+  if(A.bien) out.push(sec('Lo que salió bien')+`<div class="card"><ul class="notes ok">${A.bien.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`);
+  if(A.fuente) out.push(`<div class="note">Fuente: ${esc(A.fuente)}.</div>`);
+  return out.join('');
+}
 function totalView(a){
   const tot=a.total||1;
   return `<div class="card comp2"><div class="ct">Cómo se reparte</div>
@@ -805,7 +854,7 @@ function vCuentas(){
   const banners=`${S.askPass?`<div class="banner" style="background:var(--blue-soft);color:var(--navy)">¿Querés usar tu propia clave en este celular? <button class="link" data-act="pass">Crear mi clave</button> · <button class="link" data-act="nopass" style="color:var(--ink2)">Ahora no</button></div>`:''}
     ${S.st.fin&&!S.st.fin.ok&&a.id!=='cripto'&&a.id!=='silver'?`<div class="banner" style="background:var(--dn-soft);color:var(--dn)">Las acciones no se están actualizando en vivo: ${esc(S.st.fin.msg)}.</div>`:''}
     ${k&&daysSince(k.c.fecha)>21?`<div class="banner">Las cantidades de cada acción son del <b>${fdate(k.c.fecha)}</b>. Se corrigen con un reporte nuevo de StoneX.</div>`:''}`;
-  const tabsLbl={pos:'Posiciones',mov:'Movimientos',info:'Info'};
+  const tabsLbl={pos:'Posiciones',mov:'Movimientos',analisis:'Análisis',info:'Info'};
   return `${banners}
   <div class="accs" id="accs">${cards.map(x=>accCard(x.a, x.id===S.acc)).join('')}</div>
   <div class="card hero acch" style="--a:${c1};--b:${c2}">
@@ -821,7 +870,7 @@ function vCuentas(){
   ${compCard(a)}
   <div class="stats num">${a.stats.map(([l,v])=>`<div class="stat"><small>${esc(l)}</small><b>${v}</b></div>`).join('')}</div>
   <div class="seg">${a.tabs.map(t=>`<button data-asub="${t}" class="${S.asub===t?'on':''}">${tabsLbl[t]}</button>`).join('')}</div>
-  ${S.asub==='mov'? vMovimientos() : S.asub==='info'? infoTab(a) : posTab(a)}`}`;
+  ${S.asub==='mov'? vMovimientos() : S.asub==='info'? infoTab(a) : S.asub==='analisis'? analisisTab(a) : posTab(a)}`}`;
 }
 function drawAccChart(){
   if(S.tab!=='cuentas'||S.det) return;
@@ -1254,7 +1303,7 @@ function startLive(){ if(liveTimer) return; liveCycle(true); liveTimer=setInterv
   document.addEventListener('visibilitychange',()=>{ if(!document.hidden) liveCycle(true); }); }
 
 /* ---------- actualización automática de la app ---------- */
-const APP_VERSION='20261129030331';
+const APP_VERSION='20261216142634';
 async function checkVersion(){
   try{ const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'}); if(!r.ok) return; const j=await r.json();
     if(j.v && j.v!==APP_VERSION){ const u=new URL(location.href); if(u.searchParams.get('v')===j.v) return; u.searchParams.set('v', j.v); location.replace(u.toString()); }
