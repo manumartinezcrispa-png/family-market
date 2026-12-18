@@ -1,181 +1,171 @@
 {
- "actualizado": "2026-12-17T08:40:00-03:00",
- "resumen": "Wall Street rebotó el miércoles (S&P 500 +1,2%) de la mano de los chips: Micron subió 7,9% por un acuerdo con Apple y Sandisk 11,9%. Hoy presentan Micron su balance y el Banco de Inglaterra su decisión; el Tesoro a 10 años volvió a 4,90% y Bitcoin sigue debajo de US$ 45.000.",
+ "actualizado": "2026-12-18T08:30:00-03:00",
+ "resumen": "Wall Street voló el jueves: el S&P 500 subió 3,2% y el Nasdaq 4,1%, con Nvidia +11,8% y los chips adelante. Después del cierre Micron cayó pese a ventas récord, el Tesoro a 10 años subió a 4,99% y el Banco de Inglaterra sorprendió dejando la tasa en 4%.",
  "items": [
   {
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "tipo": "mercado",
    "tickers": [],
-   "titulo": "Wall Street rebota: el S&P 500 sube 1,2% de la mano de los chips",
-   "texto": "El S&P 500 subió 1,17% a 6.974 puntos, el Nasdaq 1,5% y el Dow 0,4%, cortando la baja del martes. Tecnología fue el mejor sector (+3%), con Nvidia, Micron, AMD y Broadcom adelante. El dólar siguió firme y el petróleo saltó más de 3%.",
-   "fuente": "Eurasia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/",
-   "imagen": "https://eurasiabusinessnews.com/wp-content/uploads/2026/12/image-21.png"
+   "titulo": "Wall Street vuela: el S&P 500 sube 3,2% y el Nasdaq 4,1%",
+   "texto": "El S&P 500 cerró en 7.196 puntos (+3,19%), el Nasdaq en 24.420 (+4,14%) y el Dow superó los 1.000 puntos de suba (+2,21%). El índice de semiconductores saltó 8,65% y el VIX, que mide el miedo, bajó 14%. Subieron 40 de las 44 grandes empresas seguidas.",
+   "fuente": "CEO Economy",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-17",
+   "imagen": "https://ceoeconomy.com/img/nyse-market-close-2026-12-17.jpg"
   },
   {
-   "fecha": "2026-12-16",
-   "tipo": "cartera",
-   "tickers": [
-    "MU"
-   ],
-   "titulo": "Micron salta 7,9% a US$ 802 por un acuerdo con Apple y presenta hoy",
-   "texto": "Micron cerró en US$ 801,79 tras anunciar compromisos por unos US$ 8.500 millones para fabricarle memoria a Apple en Virginia desde 2028. Hoy jueves presenta su trimestre después del cierre: el mercado espera ventas de US$ 62.160 millones y ganancia de US$ 38,44 por acción.",
-   "fuente": "Beinsure",
-   "url": "https://beinsure.com/news/micron-stock-surges-7-9-after-8-5-bn-apple-deal/",
-   "imagen": "https://beinsure.com/wp-content/uploads/2026/12/2-1-51.jpg"
-  },
-  {
-   "fecha": "2026-12-16",
-   "tipo": "cartera",
-   "tickers": [
-    "SNDK"
-   ],
-   "titulo": "Sandisk se dispara 11,9% a US$ 92 con el rebote de la memoria",
-   "texto": "Sandisk cerró en US$ 92,01 (+11,9%) y recuperó toda la baja del martes. No participa del acuerdo de Micron con Apple, pero el mercado lo leyó como señal de que la oferta de memoria sigue ajustada; Western Digital y Seagate también subieron cerca de 11%. Igual sigue un 17% debajo de hace un mes.",
-   "fuente": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/16/sandisk-surges-12-alongside-microns-rally-on-an-8-5-billion-apple-memory-deal-even-as-the-stock-sits-17-below-where-it-was-a-month-ago/",
-   "imagen": "https://247wallst.com/wp-content/uploads/2026/08/shutterstock_2783573015.jpg"
-  },
-  {
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "tipo": "cartera",
    "tickers": [
     "NVDA"
    ],
-   "titulo": "Nvidia rebota 3,4% a US$ 123 con el respaldo de Trump a Huang",
-   "texto": "Nvidia cerró en US$ 123,28 (+3,4%) después de tocar mínimos de 19 meses. Trump defendió al CEO Jensen Huang y dijo que la empresa le lleva años de ventaja a la competencia. Sigue abierta la investigación del Congreso por chips que llegaron a China: el secretario de Comercio declara este jueves.",
-   "fuente": "BigGo Finance",
-   "url": "https://finance.biggo.com/news/d738a3dc-8db6-404b-803b-cbd18f421711",
-   "imagen": "https://img.biggo.com/S3x58ggzTf4wX_9CSqldnia5ndoW0Y6ABFwPsUfgveg/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2Q3MzhhM2RjLThkYjYtNDA0Yi04MDNiLWNiZDE4ZjQyMTcxMV8xNzk3NDI4MzY2X2RlZmF1bHQuanBn.jpg"
+   "titulo": "Nvidia se dispara 11,8% a US$ 138, su mejor día desde noviembre",
+   "texto": "Nvidia cerró en US$ 137,77 después de que Trump dijera que vería bien vender chips de IA \"no de punta\" a China, aunque no cambió ninguna regla. En el Senado, el secretario de Comercio defendió los controles y anticipó una norma para poder desactivar chips contrabandeados. También ayudó la versión de que Anthropic negocia un crédito de US$ 17.000 millones para comprar sus chips.",
+   "fuente": "FinanceFeeds",
+   "url": "https://financefeeds.com/nvidia-nvda-stock-138-friday-after-12-percent-jump-trump-china-chip-comments-bull-151-bear-123/",
+   "imagen": "https://financefeeds.com/wp-content/uploads/2026/11/nvidia-headquarters-santa-clara-voyager-sign.jpg"
   },
   {
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "tipo": "cartera",
    "tickers": [
-    "AVGO"
+    "MU"
    ],
-   "titulo": "Broadcom sube 3,1% a US$ 361 y es la favorita de los analistas",
-   "texto": "Broadcom cerró en US$ 360,68 (+3,1%). Morgan Stanley la eligió como su acción preferida de semiconductores y Bank of America la incluyó entre sus favoritas para 2027. También ayudaron las versiones de un acuerdo entre EE.UU. y China para cooperar en chips, que la Casa Blanca no confirmó.",
-   "fuente": "Benzinga",
-   "url": "https://www.benzinga.com/markets/tech/26/12/64207576/broadcom-stock-is-gaining-wednesday-whats-going-on-2",
-   "imagen": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/16/Sunnyvale--Causa---March-1--2014-Broadco.jpg"
+   "titulo": "Micron: ventas récord, pero la acción cae después del cierre",
+   "texto": "Micron cerró en US$ 859,81 (+7,2%) y a la tarde presentó ventas de US$ 63.610 millones (+366%) y ganancia de US$ 39,93 por acción, ambas arriba de lo esperado; para el próximo trimestre proyecta US$ 68.000 millones y amplió la recompra en US$ 36.000 millones. Igual cayó entre 4% y 7% fuera de hora: advirtió que los controles de exportación y menos financiamiento para centros de datos pueden recortar la demanda de memoria en 2027-2028.",
+   "fuente": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+   "imagen": "https://api.stockanalysis.com/api/assets/photo/social/26857c8f-1910-445c-967f-7707b326f622.jpg"
   },
   {
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
+   "tipo": "cartera",
+   "tickers": [
+    "AVGO",
+    "SNDK"
+   ],
+   "titulo": "Broadcom sube 7,9% a US$ 389; Sandisk gana 4,9%",
+   "texto": "Broadcom cerró en US$ 389,05 y acumula +20% en una semana, aunque sigue 21% debajo de su máximo de US$ 495. Sandisk subió 4,9% a US$ 96,55 antes del balance de Micron, pero este viernes cae cerca de 6% antes de la apertura por el tono cauto de Micron sobre la demanda.",
+   "fuente": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9262645/broadcom-avgo-jumps-79-gf-score-99100"
+  },
+  {
+   "fecha": "2026-12-17",
    "tipo": "cartera",
    "tickers": [
     "ORCL"
    ],
-   "titulo": "Oracle extiende la suba: +3,8% a US$ 112 tras su balance",
-   "texto": "Oracle cerró en US$ 112,42 (+3,8%), con volumen 56% arriba del promedio, y suma unos 14% en dos días. El mercado sigue valorando el crecimiento de 80% de la nube y US$ 42.000 millones en nuevos contratos, aunque preocupa una inversión de US$ 90.000-95.000 millones este año que presiona el flujo de caja.",
-   "fuente": "The Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-oracle-stock-jumps-nearly-4-extending-its-rally-as-ai-cloud-demand-accelerates/"
+   "titulo": "Oracle suma 6,8% a US$ 120 pese a devolver US$ 13.300 millones",
+   "texto": "Oracle cerró en US$ 120,01 y ya encadena cinco subas seguidas (+24%). En un documento oficial informó que devolverá US$ 13.300 millones de pagos anticipados de clientes por contratos de centros de datos que canceló tras la nueva regla de EE.UU. sobre acceso remoto a chips avanzados; US$ 6.500 millones vencen dentro de un año.",
+   "fuente": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/oracle-to-refund-133bn-in-customer-prepayments-after-us-chip-368fbce7",
+   "imagen": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F81065f93-f10e-460a-ad2b-73e533f80b94.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1"
   },
   {
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "tipo": "cartera",
    "tickers": [
     "GOOG",
     "META"
    ],
-   "titulo": "Alphabet corta seis bajas seguidas; Meta sube 3,1%",
-   "texto": "Alphabet (GOOG) subió 1,3% a US$ 262,33 y cortó su racha negativa, mientras se conoció que pagaría US$ 1.000 millones para cerrar un caso con la FTC. Meta subió 3,1% a US$ 677,91, impulsada por el rebote tecnológico y el lanzamiento de su asistente Muse en WhatsApp en India.",
-   "fuente": "Zacks / NewsBreak",
-   "url": "https://www.newsbreak.com/zacks-investment-research-321723880/5074735484294-alphabet-inc-goog-outperforms-broader-market-what-you-need-to-know"
+   "titulo": "Alphabet sube 4,5% y Meta 3,8% a US$ 704",
+   "texto": "Alphabet (GOOG) subió 4,5% y se alejó de su mínimo de 52 semanas, ayudada por el lanzamiento de Gemini Titanium, un modelo de IA para encontrar fallas de ciberseguridad. Meta cerró en US$ 703,80 (+3,8%) y sumó su segunda suba seguida con el rebote de las tecnológicas.",
+   "fuente": "Kalkine",
+   "url": "https://kalkine.com/news/artificial-intelligence/why-meta-platforms-nasdaqmeta-jumped-on-the-sp-500-and-nasdaq-100-it-rode-a-second-day-of-ai-led-gains",
+   "imagen": "https://kalkine.com/featured_image/gallery/xlarge/shutterstock_2701000065_12_18_2026_10_27_28_870419.jpg"
   },
   {
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-18",
    "tipo": "cartera",
    "tickers": [
     "IBIT"
    ],
-   "titulo": "Bitcoin no levanta: sigue debajo de US$ 45.000 con el dólar fuerte",
-   "texto": "Bitcoin rondaba US$ 44.000 el miércoles (-2%) y no acompañó el rebote de las acciones; el ETF IBIT cerró en US$ 24,76 (-3,5%). Pesan el dólar en máximos de 21 meses y la Fed, que ya subió a 4%-4,25% y proyecta dos subas más en 2027.",
-   "fuente": "Decrypt",
-   "url": "https://decrypt.co/385126/Bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-   "imagen": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg"
+   "titulo": "Bitcoin rebota a US$ 45.000 y vuelve a ceder con la suba en Japón",
+   "texto": "Bitcoin subió cerca de 4% el jueves hasta unos US$ 45.400 y el ETF IBIT cerró en US$ 26,05 (+5,2%), aunque los ETF de Bitcoin siguieron con salidas de dinero. Este viernes vuelve a US$ 44.700 después de que el Banco de Japón subiera su tasa a 1,5%; el índice de miedo y codicia marca 8, \"miedo extremo\".",
+   "fuente": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/crypto-market-december-18-2026/",
+   "imagen": "https://d2jq4jjbn1fq59.cloudfront.net/kryptomarkt_18_dezember_2026_1_5671fb2dfa.webp"
   },
   {
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-17",
    "tipo": "mercado",
    "tickers": [
     "ETH"
    ],
-   "titulo": "Ethereum toca US$ 1.351 y cae 72% desde su máximo",
-   "texto": "Ether bajó hasta US$ 1.351, su nivel más bajo desde el 6 de diciembre, y el miércoles seguía cerca de ese piso. Acumula una caída de 16% en diciembre y los ETF de ether registran salidas por US$ 302 millones en el mes; el índice de miedo y codicia está en niveles extremos de miedo.",
-   "fuente": "TradingNews",
-   "url": "https://www.tradingnews.com/news/eth-usd-rebounds-to-1400-from-1351-low-as-the-1520-usd-midband-becomes-the-target",
-   "imagen": "https://www.tradingnews.com/Warehouse/content/pics/pic_88_d_42baf6b2-d65d-4b4b-a98b-f6cab8a6c198.png?1=1"
+   "titulo": "Ethereum rebota 3,8% a US$ 1.428",
+   "texto": "Ether subió 3,8% en el día hasta US$ 1.428, aunque sigue 21% abajo en el mes y casi 50% en el año. El mercado sigue atento al plan de la Fundación Ethereum para proteger la red frente a la computación cuántica.",
+   "fuente": "Fortune",
+   "url": "https://fortune.com/article/price-of-ethereum-12-17-2026/",
+   "imagen": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-17.jpg?resize=1200,600"
   },
   {
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "tipo": "cuentas",
+   "tickers": [],
    "tema": "Tasas",
-   "tickers": [],
-   "titulo": "Tasas: el Tesoro a 10 años vuelve a 4,90% y el de 30 a 5,30%",
-   "texto": "Los rendimientos subieron unos 6 puntos básicos: las ventas minoristas de noviembre vinieron mejor de lo esperado en su núcleo (+0,7%) y la gobernadora Bowman dijo que la inflación es más persistente de lo que creía. El mercado da ~80% de chances a otra suba de la Fed el 27 de enero. Cuando suben las tasas largas, bajan los precios de los bonos largos y de las acciones preferidas.",
-   "fuente": "FinancialMarkets.com",
-   "url": "https://www.financialmarkets.com/article/shoppers-kept-spending-as-factories-stalled-bond-yields-rose-anyway",
-   "imagen": "https://slwhlfackequmqhspprh.supabase.co/storage/v1/object/public/article-images/gdoc/shoppers-kept-spending-as-factories-stalled-bond-yields-rose-anyway.png?v=14d4725235"
+   "titulo": "Tasas: el Tesoro a 10 años sube a 4,99% y el de 30 a 5,38%",
+   "texto": "La tasa a 10 años subió 9 puntos básicos en el día y la de 2 años 10, a 4,81%, por la expectativa de más subas de la Fed. UBS espera dos subas más (enero y marzo, hasta 4,50%-4,75%) pero cree que el 10 años ya tocó techo y quedaría entre 4,5% y 5%. Cuando suben las tasas largas, bajan los precios de los bonos largos.",
+   "fuente": "investingLive",
+   "url": "https://investinglive.com/central-banks/ubs-sees-two-more-fed-hikes-but-says-10-year-treasury-yield-has-probably-peaked/",
+   "imagen": "https://investinglive.com/cms/media/Processed/Categories/featured/ubs-fed-hikes-treasury-yields-peaked-featured-1797543190.jpg?width=960&format=webp"
   },
   {
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "tipo": "cuentas",
+   "tickers": [],
    "tema": "Libra",
-   "tickers": [],
-   "titulo": "Reino Unido: la inflación queda en 3,6% y hoy decide el BoE",
-   "texto": "La inflación británica de noviembre se mantuvo en 3,6% anual (núcleo 2,8%), algo mejor de lo temido. El Banco de Inglaterra anuncia hoy jueves y la mayoría espera una suba a 4,25%, aunque algunos economistas ya la ven más ajustada. Si el banco central es menos duro de lo previsto, suelen subir los precios de los bonos británicos y bajar la libra.",
-   "fuente": "MoneyWeek",
-   "url": "https://moneyweek.com/economy/news/live/inflation-cpi-november-2026-report",
-   "imagen": "https://cdn.mos.cms.futurecdn.net/Qxz2upf2zPhNXog6sTCQWD-1920-80.jpg"
+   "titulo": "Sorpresa en Londres: el Banco de Inglaterra deja la tasa en 4%",
+   "texto": "El mercado esperaba una suba a 4,25%, pero el comité votó 5 a 4 por mantener la tasa; Bailey dijo que no alcanza para dos subas seguidas y dejó abierta la puerta para febrero. La libra cayó primero y después se recuperó, mientras la tasa de los bonos británicos a 10 años subió 5,5 puntos básicos. Cuando sube la tasa de los bonos del Reino Unido, baja su precio.",
+   "fuente": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9261502/bank-of-england-surprises-with-54-hold-at-4",
+   "imagen": "https://static.gurufocus.com/2003494910652751872.jpg"
   },
   {
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "tipo": "cuentas",
+   "tickers": [],
    "tema": "Petróleo",
-   "tickers": [],
-   "titulo": "El crudo rebota 3%: Brent a US$ 86 por ataques a petroleros",
-   "texto": "El Brent subió 3,6% a US$ 86,18 y el WTI 3% a US$ 78,34, desde mínimos de cuatro meses. Hubo ataques con drones a buques cerca de Irak y Arabia Saudita, y los inventarios de EE.UU. bajaron por primera vez en seis semanas. Un crudo más caro mejora la caja de las petroleras y suele sostener el precio de sus bonos.",
-   "fuente": "DTN",
-   "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/16/oil-ends-3-us-crude-draw-adds-hormuz"
+   "titulo": "El crudo salta 4%: Brent a US$ 89,66 por ataques a petroleros",
+   "texto": "El Brent cerró en US$ 89,66 y el WTI en US$ 81,51, ambos con subas de 4%, tras ataques con drones a buques cerca de Basora (Irak), el hundimiento de un tanquero en el golfo de Adén y reportes de incendios en el estrecho de Ormuz. Es la segunda suba fuerte seguida. Un crudo más caro mejora los ingresos de las petroleras y suele sostener el precio de sus bonos.",
+   "fuente": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/world/40074764",
+   "imagen": "https://media.nationthailand.com/uploads/images/md/2026/12/kW7Nnu8Jb2wnV9COd3UK.webp"
   },
   {
    "fecha": "2026-12-16",
    "tipo": "cuentas",
-   "tema": "Emergentes",
    "tickers": [],
-   "titulo": "Brasil: la bolsa corta cuatro bajas y el dólar cede a R$ 5,76",
-   "texto": "El Ibovespa subió 0,7% a 163.610 puntos, impulsado por los bancos, y el dólar bajó 0,3% a R$ 5,76. La tasa Selic sigue en 13,75% y el mercado mira el debate del presupuesto 2027. Un real más estable y tasas altas favorecen a la renta fija brasileña, aunque el dólar fuerte en el mundo sigue siendo un riesgo para la deuda emergente.",
-   "fuente": "The Rio Times",
-   "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-wednesday-december-16-2026/"
+   "tema": "Crédito",
+   "titulo": "High yield: se ensanchan los spreads y preocupan los bonos CCC",
+   "texto": "El spread de los bonos de alto rendimiento de EE.UU. llegó a 385 puntos básicos, 71 más que a fines de octubre, y la brecha entre los bonos CCC y los BB es la más amplia en tres años. Los analistas advierten que la tensión ya se veía antes en el crédito privado y que podrían subir los defaults. Cuando se ensanchan los spreads, bajan los precios de los bonos corporativos, sobre todo los de peor calificación.",
+   "fuente": "Kitco / Reuters",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/riskiest-us-junk-bonds-signal-mounting-distress-fuel-broader-credit"
   },
   {
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
+   "tipo": "cuentas",
+   "tickers": [],
+   "tema": "Emergentes",
+   "titulo": "Brasil: la bolsa sube 0,9% y el dólar baja a R$ 5,67",
+   "texto": "El Ibovespa subió 0,87% a 165.026 puntos, empujado por Wall Street y las petroleras locales, y el dólar cayó 1,6% a R$ 5,67. Con el real más firme mejora el panorama para la renta fija brasileña en dólares. Un dólar más débil frente a las monedas emergentes suele favorecer a la deuda de esos países.",
+   "fuente": "SpaceMoney",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-17-12-2026",
+   "imagen": "https://www.spacemoney.com.br/wp-content/uploads/2026/12/nvidia-acoes-relatorio-trimestral.webp"
+  },
+  {
+   "fecha": "2026-12-17",
    "tipo": "mercado",
    "tickers": [],
-   "titulo": "Argentina: el riesgo país baja a 877 tras el swap con EE.UU.",
-   "texto": "El riesgo país cayó 71 puntos a 877, su menor nivel desde el 18 de noviembre, y los bonos en dólares subieron hasta 4%. Ayudaron la renovación del swap con el Tesoro de EE.UU. hasta octubre de 2027 y la aprobación de la tercera revisión del FMI, que libera unos US$ 900 millones. El Merval, en cambio, bajó 1,3%.",
+   "titulo": "Argentina: el riesgo país cae 7% a 816 y el Merval sube 3,6%",
+   "texto": "El riesgo país bajó 62 puntos a 816, su nivel más bajo desde el 2 de noviembre, y los bonos en dólares subieron 2,1% en promedio. El Merval ganó 3,6% en pesos y los ADR subieron hasta 8% en Nueva York. Ayudaron la aprobación de la revisión del FMI, la extensión del swap con EE.UU. y la baja de la inflación.",
    "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/16/los-bonos-argentinos-rebotaron-hasta-4-y-el-riesgo-pais-cayo-debajo-de-los-900-puntos-basicos/",
-   "imagen": "https://www.infobae.com/resizer/v2/VXVLGMVN6FAZ3GXC7PADPGBIWQ.JPG?auth=b515e37678b19b10504463d574cbc751c81300c3533e4816efa52a84c8e0873a&smart=true&width=1200&height=630&quality=85"
+   "url": "https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/",
+   "imagen": "https://www.infobae.com/resizer/v2/ITNP4YNVFVCAJKOYD33NUT5FGU.JPG?auth=1c4925d365017c42f75c353ecd3c0c25adcbb4c4c47e2c9cdfcf3407f792114e&smart=true&width=1200&height=630&quality=85"
   }
  ],
  "agenda": [
   {
-   "fecha": "2026-12-17",
-   "evento": "Balance de Micron (MU), después del cierre"
-  },
-  {
-   "fecha": "2026-12-17",
-   "evento": "Decisión de tasas del Banco de Inglaterra y del BCE"
-  },
-  {
-   "fecha": "2026-12-17",
-   "evento": "Secretario de Comercio declara en el Congreso por chips de Nvidia (NVDA)"
-  },
-  {
    "fecha": "2026-12-18",
-   "evento": "Decisión de tasas del Banco de Japón"
+   "evento": "Vencimiento trimestral de opciones en Wall Street (\"triple witching\")"
   },
   {
    "fecha": "2026-12-22",
@@ -208,16 +198,16 @@
  ],
  "ideas": [
   {
-   "titulo": "Tasas: los bonos largos vuelven a sentir a la Fed",
-   "texto": "El Tesoro a 10 años volvió de 4,84% a 4,90% y el de 30 años a 5,30% en un solo día. El mercado da ~80% de chances a una nueva suba de la Fed el 27/1; antes llegan el PCE (23/12), el empleo (8/1) y la inflación de diciembre (13/1), que van a marcar el rumbo de los bonos largos."
+   "titulo": "Tasas: el 10 años otra vez cerca de 5%",
+   "texto": "El Tesoro a 10 años pasó de 4,84% el martes a 4,99% el jueves y el de 30 años a 5,38%. UBS cree que el techo está cerca (rango 4,5%-5%) aunque la Fed suba en enero y marzo; el PCE (23/12), el empleo (8/1) y la inflación de diciembre (13/1) llegan antes de la reunión del 26-27/1."
   },
   {
-   "titulo": "Reino Unido: decisión hoy",
-   "texto": "Con la inflación estable en 3,6% y el núcleo en 2,8%, el mercado igual espera que el Banco de Inglaterra suba su tasa de 4% a 4,25%. El tono para 2027 importa tanto como la decisión: hoy se descuentan dos subas más hasta fin de 2027."
+   "titulo": "Crédito: vigilar los bonos de peor calificación",
+   "texto": "El spread high yield subió de 314 a 385 puntos básicos desde fines de octubre y la brecha CCC-BB, 1.150 puntos, es la mayor en tres años. Históricamente, niveles así en los CCC aparecieron cerca de recesiones; el dato a seguir es si se contagia a los bonos BB y al grado de inversión (hoy 101 puntos)."
   },
   {
-   "titulo": "Memoria: Micron define la semana de los chips",
-   "texto": "Micron presenta hoy con un consenso de ventas de US$ 62.160 millones (+356% anual). La acción subió 7,9% y Sandisk 11,9% en la previa, así que un dato flojo podría pesar sobre todo el sector; Sandisk igual sigue 17% debajo de hace un mes."
+   "titulo": "Chips: el rally pasa la prueba de Micron",
+   "texto": "Los semiconductores subieron 8,65% en un día, pero Micron advirtió por la demanda de memoria de 2027-2028 y Sandisk y Micron caen más de 5% antes de la apertura del viernes. El vencimiento de opciones de hoy puede sumar volatilidad."
   }
  ]
 }
