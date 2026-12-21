@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-17",
- "fuente": "Cierres del 17/12",
+ "fecha": "2026-12-18",
+ "fuente": "Cierres del 18/12",
  "precios": {
-  "IBIT": 26.05,
-  "MU": 859.81,
-  "GOOG": 273.85,
-  "ORCL": 120.01,
-  "META": 703.8,
-  "SNDK": 96.55,
-  "AVGO": 389.05,
-  "NVDA": 137.77
+  "IBIT": 25.82,
+  "MU": 806.37,
+  "GOOG": 278.61,
+  "ORCL": 120.46,
+  "META": 712.46,
+  "SNDK": 92.32,
+  "AVGO": 391.05,
+  "NVDA": 141.22
  }
 }
