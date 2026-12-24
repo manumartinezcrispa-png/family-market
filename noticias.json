@@ -1,113 +1,134 @@
 {
- "actualizado": "2026-12-23T08:40:00-03:00",
- "resumen": "Wall Street cortó el martes cuatro subas seguidas: el Nasdaq cayó 1,1% por la ley que limita exportar chips y el recorte de la nota de Nvidia, mientras el Brent saltó 3,6% a US$ 93,90 y bitcoin rebotó 5%. Hoy se conoce la inflación PCE, con el Tesoro a 10 años en 5,02%.",
+ "actualizado": "2026-12-24T08:35:00-03:00",
+ "resumen": "Wall Street subió el miércoles y el Dow cerró arriba de 50.000 puntos pese a un PCE núcleo de 3,4%, el más alto en tres años, con el Tesoro a 10 años en 5,03%. Nvidia rebotó 4,4% y el petróleo cayó 3,5%; hoy Wall Street cierra temprano y mañana no opera.",
  "items": [
   {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
    "tipo": "mercado",
    "tickers": [],
-   "titulo": "Wall Street corta su racha: el Nasdaq cae 1,1% por los chips",
-   "texto": "El S&P 500 bajó 0,4% a 7.318 puntos, el Nasdaq 1,1% a 24.746 y el Dow quedó casi plano en 49.781. El índice de semiconductores se hundió 4,6% después de que la Cámara aprobara 331 a 0 la ley que restringe exportar chips avanzados de IA a China, que ahora espera la firma del presidente. Las petroleras subieron junto con el crudo.",
-   "fuente": "Stock Titan",
-   "url": "https://stocktitan.net/articles/stock-market-today-live-december-22-2026",
-   "imagen": "https://www.stocktitan.net/img/articles/stock-market-today-live-december-22-2026-cover2.webp"
+   "titulo": "El Dow pasa los 50.000 puntos pese a una inflación más alta",
+   "texto": "El Dow subió 0,65% a 50.106 puntos, el S&P 500 0,8% a 7.378 y el Nasdaq 1,1% a 25.029, en una rueda de poco volumen antes de Navidad. El rebote llegó aunque el PCE núcleo de noviembre marcó 3,4% anual, el más alto en tres años. El petróleo cayó más de 3%.",
+   "fuente": "Vista Global",
+   "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/",
+   "imagen": "https://vistapglobal.com/wp-content/uploads/2026/12/Gemini_Generated_Image_410f8a88b5099051.jpeg"
   },
   {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
    "tipo": "cartera",
    "tickers": [
     "NVDA"
    ],
-   "titulo": "Nvidia cae 4,6% tras un recorte de calificación de S&P",
-   "texto": "Nvidia cerró en US$ 134,93 después de que S&P Global bajara su nota de crédito de AA a AA-, con perspectiva negativa, por dudas sobre controles internos y posibles violaciones a las reglas de exportación que se están investigando. S&P aclaró que los números de la empresa siguen siendo sólidos. La nueva ley de chips sumó presión.",
-   "fuente": "Eurasia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/",
-   "imagen": "https://eurasiabusinessnews.com/wp-content/uploads/2026/12/image-33.png"
+   "titulo": "Nvidia rebota 4,4% por un supuesto pedido gigante de SpaceX",
+   "texto": "Nvidia cerró en US$ 140,81 después de versiones de que SpaceX compraría chips de IA por US$ 250.000 millones, lo que la convertiría en su mayor cliente en 2027. También ayudó que Trump dejara ver dudas sobre firmar la ley que limita exportar chips a China. Tigress Financial mantuvo su recomendación positiva, aunque bajó el precio objetivo a US$ 360.",
+   "fuente": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
+   "imagen": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1a4bae1da4a05d0d0e00a764e0d498057cecc411-3240x2160.jpg&w=1200&op=resize"
   },
   {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
+   "tipo": "cartera",
+   "tickers": [
+    "AVGO"
+   ],
+   "titulo": "Broadcom sube 2,8% y suma 11% en una semana",
+   "texto": "Broadcom cerró en US$ 399,65 y acumula una suba de 11% en la última semana y de casi 28% en el mes. Acompañó el rebote de los chips tras la caída del martes por la ley de exportaciones.",
+   "fuente": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9269896/broadcom-avgo-up-28-gf-value-48825-vs-39965",
+   "imagen": "https://static.gurufocus.com/news-cards/0C000017Q5.jpg"
+  },
+  {
+   "fecha": "2026-12-23",
    "tipo": "cartera",
    "tickers": [
     "MU",
-    "SNDK",
-    "AVGO"
+    "SNDK"
    ],
-   "titulo": "Micron, Sandisk y Broadcom caen con la venta de chips",
-   "texto": "Micron bajó 3,3% a US$ 773,91, Sandisk 6% a US$ 86,34 y Broadcom 2,7% a US$ 388,94. El mercado teme que las restricciones a China afecten la demanda y los precios de los chips de memoria y de IA, justo cuando ya había dudas sobre el techo del ciclo de la memoria.",
-   "fuente": "The Union Star",
-   "url": "https://www.theunionstar.com/micron-stock-price-drops-as-ai-chip-curbs-rock-wall-street-what-mus-773-91-close-signals-for-investors-next/",
-   "imagen": "https://www.theunionstar.com/wp-content/uploads/2026/12/union-12.webp"
+   "titulo": "Micron sigue floja a la espera de la firma de Trump",
+   "texto": "Micron bajó 0,4% a US$ 771,03: el mercado espera si Trump firma o veta la ley de control de exportaciones, y él mismo dijo que podría hacer caer mucho a estas acciones. También pesa el riesgo de una respuesta de China contra las memorias de EE.UU. Sandisk, en cambio, recuperó 1,2% y cerró en US$ 87,34.",
+   "fuente": "Coin Alert News",
+   "url": "https://coinalertnews.com/news/2026/12/24/micron-slides-chip-export-bill"
   },
   {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
    "tipo": "cartera",
    "tickers": [
-    "ORCL"
-   ],
-   "titulo": "Oracle corta siete subas seguidas y cede 2,4%",
-   "texto": "Oracle cerró en US$ 118,06 tras ganar cerca de 25% en siete ruedas. La baja acompañó la venta general en tecnología; el mercado sigue sopesando su fuerte crecimiento en la nube contra el gasto en centros de datos y la mayor deuda.",
-   "fuente": "GuruFocus",
-   "url": "https://www.gurufocus.com/news/9268031/oracle-orcl-falls-3-after-sevenday-rally-streak",
-   "imagen": "https://static.gurufocus.com/news-cards/0C00000C0U.jpg"
-  },
-  {
-   "fecha": "2026-12-22",
-   "tipo": "cartera",
-   "tickers": [
+    "ORCL",
     "META",
     "GOOG"
    ],
-   "titulo": "Meta sube por quinto día a US$ 732; Alphabet queda plana",
-   "texto": "Meta ganó 1,3% y cerró en US$ 732,04 a contramano de los chips; KeyBanc bajó su precio objetivo a US$ 880 pero mantuvo la recomendación positiva, y el martes pagó su dividendo trimestral. Alphabet (GOOG) terminó casi sin cambios, en US$ 286,02.",
-   "fuente": "Kalkine",
-   "url": "https://kalkine.com/news/technology/what-drove-meta-platforms-nasdaqmeta-higher-for-a-fifth-straight-day-while-chip-stocks-tumbled",
-   "imagen": "https://kalkine.com/featured_image/gallery/xlarge/shutterstock_2700511421_12_23_2026_10_51_04_433892.jpg"
+   "titulo": "Oracle, Meta y Alphabet terminan casi sin cambios",
+   "texto": "Oracle cedió 0,2% a US$ 117,82, aunque gana 4,8% en la semana; Meta bajó 0,2% a US$ 730,22 y Alphabet (GOOG) 0,2% a US$ 285,49. Las tres quedaron al margen del rebote de los chips.",
+   "fuente": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9269925/oracle-orcl-down-02-now-undervalued",
+   "imagen": "https://static.gurufocus.com/news-cards/0C00000C0U.jpg"
   },
   {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-24",
    "tipo": "cartera",
    "tickers": [
     "IBIT"
    ],
-   "titulo": "Bitcoin rebota hacia US$ 47.000 e IBIT gana 5,2%",
-   "texto": "Bitcoin subió alrededor de 5% el martes y el ETF IBIT cerró en US$ 26,59. La suba se extendió después del cierre, con bitcoin cerca de US$ 48.700, impulsada por un estudio sobre la seguridad de bitcoin frente a la computación cuántica. Los desarrolladores planean proponer mejoras de seguridad en enero.",
-   "fuente": "The Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research/",
-   "imagen": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F38a8a2f7eba00e58a27299ca54e6d894f0efb4ed-1280x720.jpg&w=1200&op=resize"
+   "titulo": "Bitcoin ronda US$ 47.500 antes del vencimiento de opciones",
+   "texto": "Bitcoin se mueve cerca de US$ 47.500 en Nochebuena, tras retroceder alrededor de 2% el miércoles. El ETF IBIT recibió US$ 58,7 millones el 23 de diciembre y cortó dos días de salidas. El viernes 25 vencen opciones por unos US$ 9.300 millones en Deribit, lo que puede traer volatilidad.",
+   "fuente": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/",
+   "imagen": "https://d2jq4jjbn1fq59.cloudfront.net/etf_zufluesse_optionsverfall_bitcoin_kurs_47500_dollar_1_0cb38cb03a.webp"
   },
   {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-21",
    "tipo": "mercado",
    "tickers": [
     "ETH"
    ],
-   "titulo": "Ethereum recupera US$ 1.500 en un día de subas cripto",
-   "texto": "Ether subió 2,8% a unos US$ 1.527, después de haber caído a US$ 1.450 el día anterior. Toda la cripto acompañó el rebote de bitcoin: Solana ganó 3,6% y Zcash casi 20%.",
-   "fuente": "NAI500",
-   "url": "https://nai500.com/blog/2026/12/crypto-market-rallies-across-the-board-on-tuesday-bitcoins-consolidation-pattern-still-awaits-validation/",
-   "imagen": "https://nai500.com/wp-content/uploads/2025/12/Bitcoin-Giant-Strategy-Increases-Holdings-Again.jpg"
+   "titulo": "Ethereum pelea los US$ 1.500 antes de Navidad",
+   "texto": "Ether perforó por momentos los US$ 1.500 y se mueve cerca de ese nivel. El 25 de diciembre vencen opciones sobre unos 872.000 ETH, con la mayor apuesta bajista justo en US$ 1.500.",
+   "fuente": "CoinStats / CryptoTicker",
+   "url": "https://coinstats.app/news/ffd113da9645748342b4d52dbf34d8dad739a6bcc768550984488c9ad335a885_Options-expiry-looms-Ethereum-price-slips-below-1500-overnight/",
+   "imagen": "https://cryptoticker.io/feed-bild/webp/optionsverfall_ethereum_kurs_unter_1500_dollar_1_56d3dc2486.jpg"
   },
   {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
    "tipo": "cuentas",
    "tickers": [],
    "tema": "Tasas",
-   "titulo": "Tasas: el Tesoro a 10 años sigue en 5,02% antes del PCE",
-   "texto": "La tasa a 10 años se mantuvo en 5,02% y la de 30 años en 5,41%, mientras el mercado da cerca de 85% de chances a una suba de la Fed el 27 de enero. Hoy miércoles se publica la inflación PCE de noviembre: se espera un núcleo de 0,2% mensual. Cuando suben las tasas largas, bajan los precios de los bonos largos.",
-   "fuente": "Aktiencheck",
-   "url": "https://aktiencheck.de/en/artikel/us-anleihen-zehnjaehrige-5-02-prozent-20-jahres-auktion-pce",
-   "imagen": "https://api.aktiencheck.de/storage/v1/object/public/article-media/media-library/7b449a35-6315-4591-9cbe-0ce9f484ccf3-commons-197784636.webp"
+   "titulo": "Tasas: PCE núcleo en 3,4% y el 10 años sube a 5,03%",
+   "texto": "La inflación PCE núcleo llegó a 3,4% anual, máximo en tres años y un poco arriba de lo esperado. El Tesoro a 10 años subió a 5,03% y el de 30 años a 5,42%; el mercado sigue dando cerca de 85% de chances a una suba de la Fed el 27 de enero. Cuando suben las tasas largas, bajan los precios de los bonos largos y de las preferidas.",
+   "fuente": "CTOL Digital",
+   "url": "https://www.ctol.digital/news/us-pce-inflation-fed-rate-hike-bets-2027-treasury-market-outlook/",
+   "imagen": "https://static.myboardtoday.com/app/fdcb87e3-3d43-4526-9db4-23dcf1b9f7ce/57d2f022-0a51-44af-8200-ae0de6a05731_-_cpk-37155026.webp"
+  },
+  {
+   "fecha": "2026-12-23",
+   "tipo": "cuentas",
+   "tickers": [],
+   "tema": "Petróleo",
+   "titulo": "Petróleo: el Brent cae 3,5% a US$ 90,65",
+   "texto": "El crudo cortó cinco subas seguidas (había ganado 13%) después de que Trump dijera que no planea volver a atacar a Irán en lo inmediato; además subieron los inventarios en EE.UU. El WTI terminó en US$ 81,29. Un crudo más barato reduce los ingresos de las petroleras y puede pesar sobre sus bonos.",
+   "fuente": "Rigzone",
+   "url": "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/",
+   "imagen": "https://images.rigzone.com/images/news/articles/Oil-Falls-as-Trump-Eases-Iran-Strike-Fears-185394-1200x628.png"
   },
   {
    "fecha": "2026-12-22",
    "tipo": "cuentas",
    "tickers": [],
-   "tema": "Petróleo",
-   "titulo": "Petróleo: el Brent salta 3,6% a US$ 93,90 por ataques a buques",
-   "texto": "El Brent cerró en US$ 93,90 y el WTI en US$ 84,34, después de que Irán dijera que otros cuatro petroleros se incendiaron cerca del estrecho de Ormuz. El bajo volumen por las fiestas amplificó el movimiento. Un crudo caro mejora los ingresos de las petroleras y suele sostener el precio de sus bonos.",
-   "fuente": "Rigzone",
-   "url": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/",
-   "imagen": "https://images.rigzone.com/images/news/articles/Oil-Surges-as-Tanker-Attacks-Intensify-185379-1200x628.png"
+   "tema": "Crédito",
+   "titulo": "Crédito: las empresas más endeudadas enfrentan un muro de vencimientos",
+   "texto": "Las empresas con calificación B- o menor deben refinanciar US$ 172.000 millones en préstamos hasta 2029, y las refinanciaciones de este trimestre se frenaron a menos de un tercio del ritmo del año. El spread del high yield está en 3,57 puntos, pero el de los bonos CCC supera los 13 puntos. Cuando se amplían los spreads, bajan los precios de los bonos corporativos, sobre todo los de peor calificación.",
+   "fuente": "CTOL Digital",
+   "url": "https://www.ctol.digital/news/us-fed-rate-hikes-2027-consumer-confidence-leveraged-debt-refinancing-wall/",
+   "imagen": "https://static.myboardtoday.com/app/fdcb87e3-3d43-4526-9db4-23dcf1b9f7ce/2ef9db2e-9a5e-4406-baef-86e3f71aac11_-_cpk-5679e6bc.webp"
+  },
+  {
+   "fecha": "2026-12-23",
+   "tipo": "cuentas",
+   "tickers": [],
+   "tema": "Oro",
+   "titulo": "Oro: otra baja leve, en torno a US$ 3.600",
+   "texto": "El oro bajó 0,2% a US$ 3.600 la onza, presionado por el Tesoro cerca de 5% y un dólar más firme; la plata, en cambio, subió 0,8% a US$ 41,97. El mercado casi no ve chances de un recorte de la Fed en enero. Con el oro débil, las mineras de oro suelen moverse todavía más que el metal.",
+   "fuente": "The Rio Times",
+   "url": "https://www.riotimesonline.com/gold-silver-precious-metals-wednesday-december-23-2026/",
+   "imagen": "https://www.riotimesonline.com/wp-content/uploads/2026/12/several-gold-bars-scattered-on-a-dark-surface-u-2d1d2b9725-scaled.jpg"
   },
   {
    "fecha": "2026-12-22",
@@ -121,60 +142,29 @@
    "imagen": "https://www.advisorperspectives.com/articles/thumbnails/298addec1c57e053c7e6ce58de30cce1c0fe9438.jpeg"
   },
   {
-   "fecha": "2026-12-22",
-   "tipo": "cuentas",
-   "tickers": [],
-   "tema": "Oro",
-   "titulo": "Oro: tercera baja seguida, cerca de US$ 3.606",
-   "texto": "El oro cayó 0,5% a US$ 3.606 la onza y la plata 0,3%, presionados por el Tesoro arriba de 5%. La confianza del consumidor de EE.UU. se desplomó a 92,2 en diciembre (se esperaba 102), lo que le dio algo de apoyo al metal en el día. Cuando cae el oro, las mineras suelen bajar todavía más que el metal.",
-   "fuente": "The Rio Times",
-   "url": "https://www.riotimesonline.com/gold-silver-precious-metals-tuesday-december-22-2026/",
-   "imagen": "https://www.riotimesonline.com/wp-content/uploads/2026/12/stacked-gold-bullion-bars-u-c03b914cec-scaled.jpg"
-  },
-  {
-   "fecha": "2026-12-22",
-   "tipo": "cuentas",
-   "tickers": [],
-   "tema": "Libra",
-   "titulo": "Libra: el gilt a 10 años en 5,03% y el BoE mira febrero",
-   "texto": "El Banco de Inglaterra dejó la tasa en 4% el 17 de diciembre por 5 votos a 4, con cuatro miembros a favor de subirla, y el mercado ve más de 80% de chances de una suba en febrero. El bono británico a 10 años rinde 5,03% y la libra está cerca de US$ 1,28. Si suben las tasas británicas, bajan los precios de los gilts; una libra débil además resta al medirlos en dólares.",
-   "fuente": "Aktiencheck",
-   "url": "https://aktiencheck.de/en/artikel/uk-gilts-zehnjaehrige-5-03-prozent-bank-of-england-februar-erhoehung",
-   "imagen": "https://api.aktiencheck.de/storage/v1/object/public/article-media/media-library/097c63ca-3697-4d99-8f99-b17d89754f95-1920px-London_MMB_C2BB2L4_Bank_of_England.webp"
-  },
-  {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
    "tipo": "mercado",
    "tickers": [],
-   "titulo": "Argentina: el Merval suma cuatro subas y el riesgo país va a 793",
-   "texto": "El Merval ganó 0,6% a 96.080 puntos, su nivel más alto desde fines de octubre, con YPF y Vista arriba de 3% por el salto del petróleo. El riesgo país subió 8 puntos, a 793, con bonos mixtos, y el dólar mayorista quedó en $1.628.",
+   "titulo": "Argentina: el Merval corta su racha y el riesgo país va a 792",
+   "texto": "El Merval cayó 0,9% a 95.208 puntos y cortó cuatro subas seguidas. El riesgo país subió 2 puntos, a 792, con bonos mixtos: los cortos subieron y los largos bajaron levemente. El dólar mayorista cerró en $1.629.",
    "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/22/el-riesgo-pais-volvio-a-acercarse-a-los-800-puntos-y-las-acciones-argentinas-extendieron-su-racha-alcista/",
-   "imagen": "https://www.infobae.com/resizer/v2/EKPFDNHC3FAPPCGMY4ZWY5UFWQ.JPG?auth=5b3de40011896bc9589c037e92330b2c417afbdc57bd2a4e42a491bbe8e3c444&smart=true&width=1200&height=630&quality=85"
+   "url": "https://www.infobae.com/economia/2026/12/23/el-riesgo-pais-volvio-a-acercarse-a-los-800-puntos-y-las-acciones-argentinas-cortaron-la-racha-alcista/",
+   "imagen": "https://www.infobae.com/resizer/v2/UCW3SYZM65F5PLEJ37NPUMWMDM.JPG?auth=635df59fbaebfdc057a6a6a3d2ca33f9b835414daf621a8bbbfbf0fb0d9d0a44&smart=true&width=1200&height=630&quality=85"
   },
   {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
    "tipo": "mercado",
    "tickers": [],
-   "titulo": "Brasil: el Ibovespa cae 0,9% y el dólar sube a R$ 5,66",
-   "texto": "La bolsa brasileña cortó cuatro subas seguidas y cerró en 165.945 puntos, con 64 de 76 acciones en baja. El real se debilitó 0,3% en un día de poco volumen antes de las fiestas.",
+   "titulo": "Brasil: el Ibovespa sube 0,6% y llega cerca de 167.000",
+   "texto": "La bolsa brasileña ganó 0,63% a 166.987 puntos, impulsada por los bancos y Vale, con 57 de 76 acciones en alza. El dólar terminó cerca de R$ 5,65, algo por debajo del martes.",
    "fuente": "SpaceMoney",
-   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-22-12-2026",
-   "imagen": "https://www.spacemoney.com.br/wp-content/uploads/2026/12/nvidia-acoes-relatorio-trimestral.webp"
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-23-12-2026"
   }
  ],
  "agenda": [
   {
-   "fecha": "2026-12-23",
-   "evento": "Inflación PCE de noviembre y PBI del tercer trimestre en EE.UU."
-  },
-  {
    "fecha": "2026-12-24",
    "evento": "Nochebuena: Wall Street cierra temprano (13 h de Nueva York)"
-  },
-  {
-   "fecha": "2026-12-24",
-   "evento": "Pedidos de subsidio por desempleo en EE.UU."
   },
   {
    "fecha": "2026-12-25",
@@ -182,7 +172,7 @@
   },
   {
    "fecha": "2026-12-25",
-   "evento": "Gran vencimiento de opciones de Bitcoin (IBIT)"
+   "evento": "Vencimiento de opciones de bitcoin y ether en Deribit (IBIT)"
   },
   {
    "fecha": "2026-12-28",
@@ -215,16 +205,16 @@
  ],
  "ideas": [
   {
-   "titulo": "Tasas: el PCE de hoy, con el 10 años en 5,02%",
-   "texto": "Se espera un PCE núcleo de 0,2% mensual y 3,3% anual, y el mercado da cerca de 85% de chances a una suba de la Fed el 27 de enero. Un dato más alto podría empujar el 10 años hacia el máximo del año (5,13%); uno más bajo daría alivio a los bonos largos."
+   "titulo": "Tasas: la Fed de enero, con el 10 años en 5,03%",
+   "texto": "El PCE núcleo en 3,4% mantuvo en 85% las chances de una suba de la Fed el 27 de enero, y los swaps descuentan cerca de 0,4 puntos de suba hasta marzo. Antes llegan el empleo (8/1) y la inflación CPI (13/1): datos fuertes podrían llevar el 10 años hacia el máximo del año (5,13%)."
   },
   {
-   "titulo": "Emergentes: rendimientos en máximos de dos años",
-   "texto": "La deuda emergente en dólares rinde en promedio 7,11%, el nivel más alto en dos años, y la emisión de 2026 cayó 7%. Para el primer trimestre de 2027 se espera una ola de colocaciones de Arabia Saudita, México, Turquía y Colombia: conviene mirar a qué tasas salen."
+   "titulo": "Crédito: el spread high yield se achicó, pero el CCC sigue caro",
+   "texto": "El spread del high yield bajó de 3,91 a 3,58 puntos en la segunda mitad de diciembre, mientras que el de los bonos CCC supera los 13 puntos. Hay US$ 172.000 millones de préstamos de empresas B- o peor para refinanciar hasta 2029: conviene mirar si se reabre la emisión en enero."
   },
   {
-   "titulo": "Chips: la ley de exportación y la nota de Nvidia",
-   "texto": "El índice de semiconductores cayó 4,6% en el día y la ley que limita las ventas de chips de IA a China espera la firma del presidente. S&P bajó la calificación de Nvidia a AA- con perspectiva negativa; las memorias (Micron, Sandisk) siguen siendo las más castigadas."
+   "titulo": "Chips: la firma (o el veto) de la ley de exportación",
+   "texto": "La ley que limita vender chips de IA a China salió 331 a 0 de la Cámara y espera la decisión de Trump, que mostró dudas. Nvidia rebotó 4,4% y Broadcom 2,8%, pero Micron siguió en baja: las memorias son las más expuestas a una respuesta de China."
   }
  ]
 }
