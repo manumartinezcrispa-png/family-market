@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-23",
- "fuente": "Cierres del 23/12 (IBIT, del 22/12)",
+ "fecha": "2026-12-24",
+ "fuente": "Cierres del 24/12 (rueda corta de Nochebuena)",
  "precios": {
-  "IBIT": 26.59,
-  "MU": 771.03,
-  "GOOG": 285.49,
-  "ORCL": 117.82,
-  "META": 730.22,
-  "SNDK": 87.34,
-  "AVGO": 399.65,
-  "NVDA": 140.81
+  "IBIT": 28.1,
+  "MU": 760.19,
+  "GOOG": 289.2,
+  "ORCL": 120.04,
+  "META": 736.89,
+  "SNDK": 87.46,
+  "AVGO": 398.35,
+  "NVDA": 141.83
  }
 }
