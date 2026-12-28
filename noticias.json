@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-25T08:45:00-03:00",
- "resumen": "Wall Street cerró la Nochebuena en alza (S&P 500 +0,7%) después de que EE.UU. y China extendieran su tregua comercial, aunque los chips quedaron flojos porque Trump dijo que firmará la ley de exportaciones. El Tesoro a 10 años sigue en torno a 5% y bitcoin roza los US$ 50.000 en Navidad.",
+ "actualizado": "2026-12-28T08:45:00-03:00",
+ "resumen": "Wall Street vuelve hoy después de una Nochebuena en alza (S&P 500 +0,7%) por la tregua comercial con China, con el Tesoro a 10 años cerca de 5% y el mercado esperando una suba de la Fed en enero. Bitcoin arranca la semana debajo de US$ 49.000 tras otra Navidad en baja.",
  "items": [
   {
    "fecha": "2026-12-25",
@@ -8,11 +8,11 @@
    "tickers": [
     "IBIT"
    ],
-   "titulo": "Bitcoin roza los US$ 50.000 y el ETF IBIT sube 5,4%",
-   "texto": "Bitcoin subió cerca de 3,6% en 24 horas y en Navidad se mueve alrededor de US$ 49.500, el día en que vencen opciones por unos US$ 9.500 millones. El ETF IBIT cerró el jueves en US$ 28,10 y recibió US$ 135,7 millones; entre todos los ETF de bitcoin entraron US$ 281,7 millones.",
-   "fuente": "Bitcoin Foundation",
-   "url": "https://bitcoinfoundation.org/news/analysis/bitcoins-christmas-comeback-50-000-within-reach-as-9-5-billion-options-expiry-looms/",
-   "imagen": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/bitcoins-christmas-comeback-50-000-within-reach-as-9-5-billion-options-expiry-lo.webp"
+   "titulo": "Bitcoin pasa otra Navidad en baja, cerca de US$ 49.000",
+   "texto": "En Navidad bitcoin se movió entre US$ 46.800 y US$ 50.500 y quedó en torno a US$ 49.300, casi 44% por debajo de un año atrás. Es la segunda Navidad seguida con caída interanual, algo que no pasaba desde 2013. El ETF IBIT, que sigue a bitcoin, vuelve a operar este lunes.",
+   "fuente": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/bitcoin-back-to-back-christmas-declines-2013/",
+   "imagen": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/25103312/library-bitcoin-posts-back-to-back-christmas-declines-for-first-.jpg"
   },
   {
    "fecha": "2026-12-24",
@@ -38,17 +38,17 @@
    "imagen": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize"
   },
   {
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "tipo": "cartera",
    "tickers": [
-    "MU",
-    "SNDK"
+    "SNDK",
+    "MU"
    ],
-   "titulo": "Micron cae 1,4% y suma cinco bajas seguidas",
-   "texto": "Micron cerró en US$ 760,19, su quinta rueda en baja, después de que Trump dijera que firmará la ley de exportación de chips aunque podría desatar una guerra comercial. Las memorias son las más expuestas a una respuesta de China. Sandisk llegó a subir 2,7% en la mañana, pero terminó casi plana en US$ 87,46.",
-   "fuente": "The Cryptonomist",
-   "url": "https://en.cryptonomist.ch/2026/12/24/micron-stock-micron-stock-analysis-760-19/",
-   "imagen": "https://cryptonomist.ch/wp-content/uploads/2026/12/Micron-stock-4.webp"
+   "titulo": "Sandisk cae 9% en la semana pese a subir 195% en el año",
+   "texto": "Sandisk cerró la Nochebuena en US$ 87,46 y perdió 9% en la semana, aunque en 2026 casi triplica su precio; Micron, en US$ 760,19, gana 167% en el año. Wells Fargo bajó su objetivo para Sandisk de US$ 163 a US$ 100 y en Wall Street se dividen sobre cuánto dura el ciclo de las memorias.",
+   "fuente": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/25/sandisk-is-down-9-in-a-week-even-after-a-195-run-this-year-as-wall-street-splits-on-memory-can-sndk-stock-hit-100-in-2027/",
+   "imagen": "https://247wallst.com/wp-content/uploads/2026/08/shutterstock_2747753477.jpg"
   },
   {
    "fecha": "2026-12-24",
@@ -100,6 +100,17 @@
    "fecha": "2026-12-24",
    "tipo": "cuentas",
    "tickers": [],
+   "tema": "Crédito",
+   "titulo": "Crédito privado: bajan los rescates, pero crece el estrés",
+   "texto": "Los pedidos de rescate en los grandes fondos de crédito privado bajaron 10% en el cuarto trimestre, pero más empresas pasaron a pagar intereses con más deuda en vez de efectivo. La tasa de default del sector en EE.UU. bajó a 5,8% en noviembre, y 26 de 45 vehículos que cotizan valen menos del 70% de sus activos. Cuando aumenta el estrés de las empresas endeudadas, se amplían los spreads y bajan los precios de los bonos de mayor riesgo.",
+   "fuente": "Reuters / Kitco",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/private-credit-roundup-2026-closes-redemptions-ease-and-loan-stress",
+   "imagen": "https://images.kitco.com/img/extract_0_0_1279_720,width_1200,enlarge,format_jpeg/icms/a8c61b15-b8e3-48e2-a4b5-09fed9190dc1.webp"
+  },
+  {
+   "fecha": "2026-12-24",
+   "tipo": "cuentas",
+   "tickers": [],
    "tema": "Petróleo",
    "titulo": "Petróleo: Brent firme en US$ 90,80 tras un ataque a un buque",
    "texto": "El Brent subió 0,2% a US$ 90,80 y el WTI bajó 0,4% a US$ 80,93, después de que un proyectil impactara un petrolero frente a Omán y Kuwait reportara drones hostiles. En la semana el Brent ganó casi 1%. Un crudo alto mejora los ingresos de las petroleras y suele sostener el precio de sus bonos.",
@@ -119,35 +130,25 @@
    "imagen": "https://latinfinance.com/wp-content/uploads/2026/12/Market-Talk-Bonds-photo-Rodrigo-Gonzalez.jpeg"
   },
   {
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-22",
    "tipo": "cuentas",
    "tickers": [],
-   "tema": "Oro",
-   "titulo": "Oro: rebota a US$ 3.646 y la plata sube 1,4%",
-   "texto": "El oro ganó 0,4% a US$ 3.646 la onza después de bajar cerca de US$ 3.580, ayudado por un dólar algo más débil; la plata subió 1,4% a US$ 43,11 y el platino 3,3%. Con el Tesoro cerca de 5%, tener metal sin renta sigue siendo más caro. Las mineras de oro suelen amplificar los movimientos del metal.",
-   "fuente": "USAGOLD",
-   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
+   "tema": "Libra",
+   "titulo": "Libra: gilt a 10 años en 5,03% y el BoE podría subir en febrero",
+   "texto": "El bono del Reino Unido a 10 años rinde cerca de 5,03%, debajo del casi 5,5% de octubre. El Banco de Inglaterra dejó la tasa en 4% el 17 de diciembre, pero con cuatro de nueve votos a favor de subir, y el mercado da cerca de 83% de chances a una suba en febrero. Una suba de tasas en el Reino Unido suele pesar sobre los precios de los gilts y sostener a la libra.",
+   "fuente": "Aktiencheck",
+   "url": "https://aktiencheck.de/en/artikel/uk-gilts-zehnjaehrige-5-03-prozent-bank-of-england-februar-erhoehung",
+   "imagen": "https://api.aktiencheck.de/storage/v1/object/public/article-media/media-library/097c63ca-3697-4d99-8f99-b17d89754f95-1920px-London_MMB_C2BB2L4_Bank_of_England.webp"
   },
   {
-   "fecha": "2026-12-23",
-   "tipo": "cuentas",
-   "tickers": [],
-   "tema": "Latam",
-   "titulo": "Latam: MercadoLibre encadena seis subas, pero sigue 34% abajo",
-   "texto": "MercadoLibre subió 0,56% a US$ 1.517 y sumó seis ruedas en alza (casi 7% en cinco días). Todavía está 34% debajo de su máximo de enero, por la preocupación por el costo de su negocio de crédito, que creció 62%, y la morosidad en Brasil. Cuando mejora el ánimo con la región, las acciones latinoamericanas suelen rebotar más que el promedio.",
-   "fuente": "JournalArta",
-   "url": "https://journalarta.com/en/2026/12/24/mercadolibre-extends-rally-to-six-sessions-as-credit-costs-cloud-recovery/",
-   "imagen": "https://journalarta.com/wp-content/uploads/2026/12/mercadolibre-extends-rally-to-six-sessions-as-credit-costs-c-e72fc5-ja-discover-1200x675.jpg"
-  },
-  {
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "tipo": "mercado",
    "tickers": [],
-   "titulo": "Argentina: el Merval sube 0,4% y el riesgo país queda en 792",
-   "texto": "El Merval ganó 0,4% a 95.492 puntos en la rueda corta de Nochebuena y en diciembre acumula 11,5% en dólares. El riesgo país se mantuvo en 792 puntos, con leves subas en Bonares y Globales. El dólar mayorista cerró en $1.629 y el contado con liquidación en $1.764.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/economia/las-acciones-argentinas-extienden-el-rebote-en-una-rueda-reducida-por-nochebuena-nid24122026/",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/wall-street-abre-media-rueda-este-24-de-VZLOPN3NOZGQRPZ2FYC3CT3ZBA.jpg?auth=1a4fcde1a866ecac1ec5ee88af1d81a89b9054501f2605eed43352aeedeecbea&width=1200&height=800&quality=70&smart=true"
+   "titulo": "Argentina: el riesgo país baja a 791 y el Merval gana 2,4%",
+   "texto": "En la semana de Navidad el Merval subió 2,4% a 95.438 puntos y el riesgo país bajó 14 puntos a 791, debajo de 800 por primera vez desde octubre. Los Globales suben cerca de 8% en diciembre y las reservas del BCRA llegaron a US$ 52.978 millones, el nivel más alto desde 2019. A unas dos semanas está el pago grande de bonos en dólares.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/",
+   "imagen": "https://www.infobae.com/resizer/v2/RQMJLTDCWZDO5MI6GFKAF2KBDM.JPG?auth=0eb9fc83bfad965331f91552f4b83e01e93a12d514a62b8efa5fa3d52e3fa934&smart=true&width=1200&height=630&quality=85"
   },
   {
    "fecha": "2026-12-23",
@@ -162,20 +163,20 @@
  ],
  "agenda": [
   {
-   "fecha": "2026-12-25",
-   "evento": "Navidad: Wall Street cerrado"
-  },
-  {
-   "fecha": "2026-12-25",
-   "evento": "Vencimiento de opciones de bitcoin y ether en Deribit (IBIT)"
-  },
-  {
    "fecha": "2026-12-28",
    "evento": "Vuelven a operar Wall Street y la bolsa de Brasil"
   },
   {
    "fecha": "2026-12-28",
    "evento": "Fecha de corte para el dividendo de Micron (MU)"
+  },
+  {
+   "fecha": "2026-12-30",
+   "evento": "Minutas de la última reunión de la Fed"
+  },
+  {
+   "fecha": "2026-12-31",
+   "evento": "Último día hábil del año en Wall Street"
   },
   {
    "fecha": "2027-01-01",
@@ -209,15 +210,15 @@
  "ideas": [
   {
    "titulo": "Tasas: enero define si la Fed vuelve a subir",
-   "texto": "El 10 años terminó la semana en 5,02% y el 30 años en 5,44%, con 85% de chances de una suba de la Fed el 27 de enero. La mediana de la Fed apunta a 4,6% a fines de 2027, dos subas más; el empleo (8/1) y la inflación CPI (13/1) van a mover los bonos largos."
+   "texto": "El 10 años cerró la semana en 5,02% y el 30 años en 5,44%, con cerca de 85% de chances de una suba de la Fed el 27 de enero. Las minutas (30/12), el empleo (8/1) y la inflación CPI (13/1) van a mover los bonos largos y las preferidas."
   },
   {
-   "titulo": "Chips: la ley ya tiene firma prometida",
-   "texto": "Trump dijo que no la vetará: frena la venta a China de los chips de IA más potentes por al menos 18 meses, y China promete contramedidas. El 24/12 el índice de semiconductores cayó 0,9% mientras el Nasdaq subía 0,6%, y Micron ya suma cinco bajas seguidas."
+   "titulo": "Crédito: el riesgo está en los más endeudados",
+   "texto": "En crédito privado bajaron los rescates, pero crecen los pagos de intereses con más deuda y las reestructuraciones, y la mayoría de los vehículos cotizados vale menos de 70% de sus activos. Conviene seguir los spreads de high yield en enero, cuando vuelvan las emisiones."
   },
   {
-   "titulo": "Emergentes: el arranque de 2027",
-   "texto": "Argentina paga unos US$ 4.400 millones de bonos el 9 de enero con el riesgo país en 792 puntos. En la región se espera que Chile, Colombia y México salgan primero a emitir, con el spread corporativo latinoamericano en torno a 2,9 puntos."
+   "titulo": "Reino Unido y emergentes: dos frentes de enero",
+   "texto": "En el Reino Unido el mercado da 83% de chances a una suba del Banco de Inglaterra en febrero, con el gilt a 10 años en 5,03%. En la región, Argentina paga unos US$ 4.400 millones el 9 de enero con el riesgo país en 791, y Chile, Colombia y México saldrían primero a emitir."
   }
  ]
 }
