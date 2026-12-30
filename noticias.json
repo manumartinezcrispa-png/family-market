@@ -1,159 +1,169 @@
 {
- "actualizado": "2026-12-29T08:30:00-03:00",
- "resumen": "Wall Street arrancó la última semana del año con bajas leves por el ataque de EE.UU. a Cuba y la ley que limita la venta de chips a China. El Tesoro a 10 años sigue en 5,04%, el mercado da más de 80% a una suba de la Fed en enero y bitcoin volvió debajo de US$ 49.000.",
+ "actualizado": "2026-12-30T08:40:00-03:00",
+ "resumen": "Wall Street cayó por segundo día, con Micron (-4,5%) a la cabeza de la baja de los chips, y el Tesoro a 10 años subió a 5,07% tras una subasta floja a 7 años. Hoy salen las minutas de la Fed, con 85% de chances de una suba en enero; bitcoin sigue cerca de US$ 48.600.",
  "items": [
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "tipo": "mercado",
    "tickers": [],
-   "titulo": "Wall Street baja levemente por Cuba y la ley de chips",
-   "texto": "El S&P 500 cayó 0,16% a 7.419 puntos, el Dow 0,11% a 50.482 y el Nasdaq 0,38% a 25.091. Pesaron el ataque de EE.UU. a instalaciones militares en La Habana y la ley que restringe la venta de chips de IA a China, que entra en vigor sin la firma de Trump. Energía fue el mejor sector y el oro bajó 1%.",
+   "titulo": "Wall Street baja por segundo día con la tecnología en rojo",
+   "texto": "El S&P 500 cedió 0,35% a 7.393 puntos, el Nasdaq 0,61% a 24.936 y el Dow quedó casi plano en 50.456. Pesaron la caída de los chips y la suba de las tasas del Tesoro; Meta perdió 1% y cerró en US$ 722,07. El oro bajó 1,4% y Cisco marcó un récord.",
    "fuente": "The Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/",
-   "imagen": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F19c2b2ed51459d61b138d1be369f7433c4f004ab-3240x2160.jpg&w=1200&op=resize"
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise",
+   "imagen": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F61001b1f405b4364cedb6fbed9aced24b401fe7d-2190x1369.jpg&w=1200&op=resize"
   },
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
+   "tipo": "cartera",
+   "tickers": [
+    "MU"
+   ],
+   "titulo": "Micron cae 4,5% y suma siete ruedas seguidas en baja",
+   "texto": "Micron cerró en US$ 712,35, golpeada por la idea de que la suba de precios de la memoria se está frenando. TrendForce espera que la DRAM suba 3% a 8% en el primer trimestre de 2027, contra 10% a 15% en este trimestre. A eso se suma la salida de la china CXMT de la lista negra del Pentágono.",
+   "fuente": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/83883",
+   "imagen": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/77eb354c86e0812fe744a7986d9ea533ef4236e53d5becb1594b19dacba641bc.webp"
+  },
+  {
+   "fecha": "2026-12-29",
+   "tipo": "cartera",
+   "tickers": [
+    "GOOG"
+   ],
+   "titulo": "Google revela que un hacker robó código de dos modelos Gemini",
+   "texto": "Google informó que entre el 24 y el 25 de diciembre un intruso copió código de dos modelos de Gemini 4, aunque dice que no hay señales de acceso a datos de usuarios ni de cambios en los modelos. La acción clase C cayó 1,4% y cerró en US$ 281,75, mientras las de ciberseguridad subieron.",
+   "fuente": "Invezz",
+   "url": "https://invezz.com/en-ae/news/2026/12/29/alphabet-stock-falls-as-google-reveals-theft-of-code-from-two-gemini-ai-models/",
+   "imagen": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/Engineers-working-at-Googles-office.png"
+  },
+  {
+   "fecha": "2026-12-29",
    "tipo": "cartera",
    "tickers": [
     "NVDA",
     "AVGO"
    ],
-   "titulo": "Broadcom sube 1,4% y Nvidia queda plana pese a la ley de chips",
-   "texto": "Las dos arrancaron en baja antes de la apertura, pero se recuperaron durante la rueda. Broadcom cerró en US$ 404,12 (+1,44%) y Nvidia en US$ 141,85, casi sin cambios. La ley que limita la venta de chips de IA avanzados a China entra en vigor el 1 de enero.",
-   "fuente": "Kotak Neo",
-   "url": "https://www.kotakneo.com/news/global-markets/ai-stocks-recover-from-early-selling-pressure-how-nvidia-broadcom-amd-and-intel-stocks-progressed-on-wall-street/",
-   "imagen": "https://www.kotakneo.com/uploads/ai_stocks_recover_from_early_selling_pressure_0e804e7e7f.webp"
+   "titulo": "Nvidia cede 1,2% y Broadcom 1,5% antes de la ley de chips",
+   "texto": "Nvidia cerró en US$ 140,11 y Broadcom en US$ 397,98, en una rueda floja para todo el sector de semiconductores. El mercado sigue atento a la ley que limita la venta de chips de IA avanzados a China, que rige desde el 1 de enero.",
+   "fuente": "KuCoin News",
+   "url": "https://www.kucoin.com/news/flash/u-s-stocks-drop-for-second-consecutive-day-amid-google-code-theft-and-rising-bond-yields"
   },
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "tipo": "cartera",
    "tickers": [
-    "MU",
     "SNDK"
    ],
-   "titulo": "Micron cae 1,8% porque el Pentágono saca a la china CXMT de su lista",
-   "texto": "El Pentágono retiró a CXMT, el mayor fabricante chino de memoria DRAM, de su lista de empresas militares, lo que le abre la puerta a más clientes y presiona los precios de sus rivales. Micron cerró en US$ 746,26 tras tocar US$ 725 en el día, y era su primera rueda sin el dividendo. Sandisk, que hace memoria NAND, se dio vuelta y terminó en US$ 87,70 (+0,3%).",
-   "fuente": "Invezz",
-   "url": "https://invezz.com/news/2026/12/29/why-micron-stock-faces-a-fresh-threat-after-a-surprise-pentagon-decision/",
-   "imagen": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/4-9.png"
+   "titulo": "Sandisk baja 1,3% por la ley de chips y las dudas sobre la IA",
+   "texto": "La acción cerró cerca de US$ 86,50. Pesan la ley que restringe la venta de chips de IA a China y la advertencia de analistas de que la memoria podría sufrir si se frena el gasto en IA. Además, TrendForce prevé que los precios de la memoria NAND bajen 3% a 8% a comienzos de 2027.",
+   "fuente": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64473494/whats-going-on-with-sandisk-stock-tuesday-7",
+   "imagen": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/29/Milpitas--Ca---Feb--12--2017-Sandisk---A.jpg"
   },
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "tipo": "cartera",
    "tickers": [
     "ORCL"
    ],
-   "titulo": "Oracle cae 1,9% por un informe de que OpenAI no cumplió sus metas",
-   "texto": "Según un informe, OpenAI quedó por debajo de sus propios objetivos de ingresos en el cuarto trimestre y quemó unos US$ 13.500 millones de caja. Oracle tiene un contrato de US$ 300.000 millones con OpenAI para centros de datos, así que el dato golpeó la acción, que cerró en US$ 117,71.",
-   "fuente": "Kalkine",
-   "url": "https://kalkine.com/news/artificial-intelligence/why-oracle-nyseorcl-is-sinking-a-report-says-openai-missed-its-own-fourth-quarter-targets",
-   "imagen": "https://kalkine.com/featured_image/gallery/xlarge/shutterstock_2177289079_12_28_2026_15_17_10_588886.jpg"
+   "titulo": "Oracle cae 2,1% y acumula otra semana negativa",
+   "texto": "Oracle cerró en US$ 115,26 y ya pierde 2,4% en la semana. Sigue pesando el informe de que OpenAI, su gran cliente de centros de datos, no llegó a sus metas de ingresos del cuarto trimestre.",
+   "fuente": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9274850/is-oracle-orcl-a-bargain-after-21-drop"
   },
   {
-   "fecha": "2026-12-28",
-   "tipo": "cartera",
-   "tickers": [
-    "META",
-    "GOOG"
-   ],
-   "titulo": "Meta y Alphabet ceden más de 1% con las dudas sobre la IA",
-   "texto": "Meta cerró en US$ 729,10 (-1,1%) y la acción clase C de Alphabet en US$ 285,76 (-1,2%). Pesaron el informe sobre la desaceleración de ingresos de OpenAI, las dudas sobre el retorno de la inversión en IA y la tensión con Cuba. Comunicaciones fue el sector más flojo del día.",
-   "fuente": "Benzinga",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64460635/why-is-meta-stock-falling-today-tech-weakness-weighs-on-shares",
-   "imagen": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/28/Meta-Faces-Child-Safety-Case.jpg"
-  },
-  {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "tipo": "cartera",
    "tickers": [
     "IBIT"
    ],
-   "titulo": "Bitcoin toca US$ 47.646 tras el ataque a Cuba",
-   "texto": "Bitcoin borró la suba navideña por encima de US$ 50.000 y llegó a caer 6% desde ese pico; a la noche rondaba US$ 48.750. Strategy, la mayor compradora corporativa, cortó una racha de ocho semanas de compras y usó la plata para recomprar acciones preferidas. El ETF IBIT cerró en US$ 27,52 (-2,1%).",
-   "fuente": "Bitcoin Magazine",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike"
+   "titulo": "Bitcoin recupera US$ 49.000 por la mañana pero vuelve a ceder",
+   "texto": "Bitcoin llegó a US$ 49.189 temprano con el regreso de compras en los ETF, pero a la tarde volvió a rondar US$ 48.600. El índice de sentimiento sigue en \"miedo extremo\" y billeteras ligadas a Mt. Gox movieron unos 34.000 bitcoins. El ETF IBIT cerró en US$ 27,11 (-1,5%).",
+   "fuente": "The Crypto Times",
+   "url": "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/",
+   "imagen": "https://www.cryptotimes.io/wp-content/uploads/2026/12/Crypto-Market-Today-BTC-Reclaims-49K-ETF-Inflows-Return-ZEC-Leads-Gains.jpeg"
   },
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "tipo": "cuentas",
    "tickers": [],
    "tema": "Tasas",
-   "titulo": "Tasas: la subasta a 2 años paga 4,86%, lo más alto desde 2024",
-   "texto": "El Tesoro colocó US$ 69.000 millones a 2 años a 4,864%, el rendimiento más alto desde mayo de 2024, con la demanda más floja desde marzo. El 10 años quedó en 5,04% y el 30 años en 5,44%, y el mercado da más de 80% de chances a una suba de la Fed el 27 de enero. Cuando suben las tasas, bajan los precios de los bonos, y más los de plazo largo.",
-   "fuente": "StockAnalysis",
-   "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/",
-   "imagen": "https://api.stockanalysis.com/api/assets/photo/social/518fa43f-f44d-4d10-b191-1fff1205e246.jpg"
+   "titulo": "Tasas: subasta floja a 7 años y el 10 años sube a 5,07%",
+   "texto": "El Tesoro colocó US$ 44.000 millones a 7 años a 4,985%, con la menor demanda en varios meses, y los bancos intermediarios se quedaron con más papeles de lo habitual. El 10 años cerró en 5,07% y el 30 años rondaba 5,47%; hoy salen las minutas de la Fed y el mercado da 85% a una suba en enero. Cuando suben las tasas largas, bajan los precios de los bonos largos.",
+   "fuente": "CTOL Digital",
+   "url": "https://www.ctol.digital/news/us-treasury-seven-year-auction-4985-yield-dealers-financing-pressure-2027/",
+   "imagen": "https://static.myboardtoday.com/app/fdcb87e3-3d43-4526-9db4-23dcf1b9f7ce/80b82dcf-da8e-42df-862c-65b960ef1e42_-_cpk-57fba582.webp"
   },
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "tipo": "cuentas",
    "tickers": [],
    "tema": "Petróleo",
-   "titulo": "Petróleo: el Brent baja a US$ 90,15 pese al ataque a Cuba",
-   "texto": "El Brent cayó 0,7% y el WTI 1,3% a US$ 79,89, porque el dólar más fuerte pesó más que la tensión en el Caribe: Cuba importa casi todo su petróleo. El riesgo sigue en Ormuz, donde continúan los ataques a buques y Irán dice que no habrá apertura sin acuerdo. Un crudo firme sostiene la capacidad de pago de las petroleras y de los países productores.",
-   "fuente": "Rigzone",
-   "url": "https://www.rigzone.com/news/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article",
-   "imagen": "https://images.rigzone.com/images/news/articles/Crude-Falls-as-Stronger-Dollar-Limits-Gains-185416-1200x628.png"
+   "titulo": "Petróleo: el Brent cierra en US$ 89,37 pese a ataques a buques",
+   "texto": "El crudo llegó a subir más de 1% por ataques a tanqueros cerca de Omán, Irak y el estrecho de Ormuz, pero terminó en baja: el Brent cayó 0,9% y el WTI 1,2% a US$ 78,93. Irán pone como condición para negociar que EE.UU. levante el bloqueo naval y las sanciones. Un crudo estable ayuda a la caja de las petroleras y sostiene el precio de sus bonos.",
+   "fuente": "The Nation",
+   "url": "https://www.nationthailand.com/news/world/40075221",
+   "imagen": "https://media.nationthailand.com/uploads/images/md/2026/12/AQx3qwOo6FNLp8zuMjB6.webp"
   },
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "tipo": "cuentas",
    "tickers": [],
-   "tema": "Libra",
-   "titulo": "Libra: cerca del mínimo del año y gilts a 30 años en 5,54%",
-   "texto": "La libra cotiza en US$ 1,2768, apenas por encima de su mínimo de 2026, después de que el Banco de Inglaterra mantuviera la tasa en 4% con cuatro votos a favor de subirla. El gilt a 10 años rinde 5,04% y el de 30 años 5,54%, y el mercado espera una suba el 4 de febrero. Si la libra baja, los bonos británicos valen menos medidos en dólares.",
-   "fuente": "TradingNews",
-   "url": "https://www.tradingnews.com/news/gbp-usd-price-forecast-pound-slips-to-1-2768-1-2716-low-must-hold-1-2925-usd-target",
-   "imagen": "https://www.tradingnews.com/Warehouse/content/pics/pic_88_d_42baf6b2-d65d-4b4b-a98b-f6cab8a6c198.png?1=1"
+   "tema": "Oro",
+   "titulo": "Oro: cae 1,5% y va camino a su peor año desde 2013",
+   "texto": "El oro bajó a US$ 3.540 la onza por el dólar firme y las tasas en alza antes de las minutas de la Fed; la plata cedió 2,1%. En el año pierde más de 17% y está 36% debajo del récord de enero. Cuando suben las tasas reales y el dólar, el oro y las mineras de oro suelen sufrir.",
+   "fuente": "The Nation",
+   "url": "https://www.nationthailand.com/business/trading-investment/40075220",
+   "imagen": "https://media.nationthailand.com/uploads/images/md/2026/12/XyVzkp1kyL4k16tGO1dK.webp"
   },
   {
-   "fecha": "2026-12-25",
+   "fecha": "2026-12-22",
    "tipo": "cuentas",
    "tickers": [],
-   "tema": "Crédito",
-   "titulo": "Crédito: se calma el high yield, pero los CCC siguen caros",
-   "texto": "El spread de los bonos de menor calificación (CCC) bajó a 13,3 puntos desde el pico de 14,2 de noviembre, y el del high yield total a 3,55 desde 3,77. Aun así, los CCC rinden cerca de 18% y perdieron casi 8% en el año, con telecomunicaciones y medios como los sectores más golpeados. Cuando los spreads se achican, suben los precios de los bonos corporativos.",
-   "fuente": "Le Private Banker",
-   "url": "https://leprivatebanker.com/2026/12/25/deep-junk-bond-spreads-ease-to-13-32-points-from-a-2026-high-of-14-17-but-ccc-debt-still-trades-at-recession-era-premiums/",
-   "imagen": "https://leprivatebanker.com/wp-content/uploads/2026/12/pexels-photo-38963051.jpeg"
+   "tema": "Emergentes",
+   "titulo": "Emergentes: el peor diciembre de emisiones de deuda desde 2008",
+   "texto": "Los países y empresas emergentes colocaron solo US$ 3.300 millones en bonos en diciembre, 70% menos que hace un año, por el costo más alto de financiarse. El rendimiento promedio de su deuda en dólares y euros tocó 7,11%, el máximo en dos años; se espera un repunte en enero con Arabia Saudita, Colombia, México y Turquía. Cuando suben las tasas de EE.UU., la deuda emergente tiende a bajar de precio, aunque paga más a quien compra nuevo.",
+   "fuente": "Crisis Monitor",
+   "url": "https://crisismonitor.gr/en/2026/12/22/emerging-markets-worst-december-bond-issuance-since-2008/",
+   "imagen": "https://crisismonitor.gr/wp-content/uploads/2026/09/tumisu-trader-stocks-markets-5129770.jpg"
   },
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "tipo": "mercado",
    "tickers": [],
-   "titulo": "Argentina: el Merval cae 2,1% y el riesgo país sube a 794",
-   "texto": "Las acciones acompañaron la cautela de Wall Street y el Merval terminó en 93.475 puntos; Mercado Libre cedió 0,9%. El riesgo país subió dos puntos y las reservas bajaron US$ 219 millones por la caída del oro. El dólar mayorista cerró en $1.630 y el blue marcó un récord nominal de $1.720.",
+   "titulo": "Argentina: el riesgo país vuelve a superar los 800 puntos",
+   "texto": "El riesgo país subió 7 puntos a 803, el nivel más alto desde el 17 de diciembre, y los bonos en dólares bajaron 0,2%. El Merval cedió 0,1% en pesos, aunque en diciembre gana 10%. El Banco Central no compró dólares por tercera rueda seguida y el mayorista bajó a $1.629.",
    "fuente": "Infobae",
-   "url": "https://www.infobae.com/economia/2026/12/28/los-activos-argentinos-acompanaron-la-cautela-externa-subio-el-riesgo-pais-y-cayeron-las-acciones/",
-   "imagen": "https://www.infobae.com/resizer/v2/JD3HGXSL6RHOZA6KLHAQZNGH6Q.JPG?auth=d43c84f64a1a91375860ff9ded42f8af004e41be05a7ea9f856517e762a5d7d0&smart=true&width=1200&height=630&quality=85"
+   "url": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-volvio-a-superar-los-800-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/",
+   "imagen": "https://www.infobae.com/resizer/v2/BVUY6VJVFFHZDG4JQHTYLDTK3M.JPG?auth=974c50a80c7785a632914cea81af066fe728e316f806c4c9f39006b08c9ca269&smart=true&width=1200&height=630&quality=85"
   },
   {
-   "fecha": "2026-12-28",
+   "fecha": "2026-12-29",
    "tipo": "mercado",
    "tickers": [],
-   "titulo": "Brasil: el Ibovespa aguanta estable y el dólar sube a R$ 5,68",
-   "texto": "El Ibovespa cerró en 166.997 puntos (+0,01%) después de llegar a caer más de 1% en el día por la tensión con Cuba. El dólar subió 0,65% a R$ 5,681. Magazine Luiza saltó 12% y lideró las subas.",
+   "titulo": "Brasil: el Ibovespa sube 0,74% y el dólar queda en R$ 5,67",
+   "texto": "La bolsa de San Pablo cerró en 168.225 puntos en la penúltima rueda del año, con subas en Hapvida, Assaí y las distribuidoras de combustible. Magazine Luiza se desplomó casi 20% tras negar un acuerdo con JD.com.",
    "fuente": "SpaceMoney",
-   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-28-12-2026"
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-29-12-2026/",
+   "imagen": "https://www.spacemoney.com.br/wp-content/uploads/2026/12/cruz-da-morte-nikkei-bolsa-japao.webp"
   },
   {
-   "fecha": "2026-12-26",
+   "fecha": "2026-12-29",
    "tipo": "mercado",
    "tickers": [
     "ETH"
    ],
-   "titulo": "Ethereum va camino a su tercer peor año: -47% en 2026",
-   "texto": "Ethereum arrancó el año cerca de US$ 2.970 y ronda US$ 1.580, una caída de 47% que solo superan 2018 y 2022. Subió 71% en el tercer trimestre pero perdió más de 40% en el cuarto. BitMine, uno de sus mayores compradores corporativos, pausó las compras.",
-   "fuente": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/ethereum-third-worst-year-down-47-percent/",
-   "imagen": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/26161804/library-ethereum-faces-its-third-worst-year-down-about-47-in-202.jpg"
+   "titulo": "Ethereum ronda US$ 1.550 y pierde 47% en el año",
+   "texto": "Ether cotizaba en US$ 1.547,70 el martes a la mañana, apenas arriba del día anterior pero 5,7% abajo en el mes. En los ETF de Ethereum siguen las salidas, mientras BNB rondaba US$ 463.",
+   "fuente": "Fortune",
+   "url": "https://fortune.com/article/price-of-ethereum-12-29-2026/",
+   "imagen": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Ethereum-Dec-29.jpg?resize=1200,600"
   }
  ],
  "agenda": [
   {
    "fecha": "2026-12-30",
-   "evento": "Minutas de la última reunión de la Fed"
+   "evento": "Minutas de la última reunión de la Fed (16 h de Argentina)"
   },
   {
    "fecha": "2026-12-31",
@@ -194,16 +204,16 @@
  ],
  "ideas": [
   {
-   "titulo": "Tasas: la demanda de bonos cortos se enfría",
-   "texto": "La subasta a 2 años salió a 4,864% con la menor demanda desde marzo, y el 10 años (5,04%) y el 30 años (5,44%) siguen cerca de máximos. Las minutas (30/12), el empleo (8/1) y la inflación CPI (13/1) van a definir si se confirma la suba de la Fed del 27 de enero, que el mercado da en más de 80%."
+   "titulo": "Tasas: las subastas del Tesoro muestran menos apetito",
+   "texto": "Esta semana las subastas a 2, 5 y 7 años salieron con tasas más altas de lo esperado; la de 7 años tuvo una demanda de 2,30 veces lo ofrecido, contra 2,43 en noviembre. Con el 10 años en 5,07% y el 30 años cerca de 5,47%, las minutas de hoy van a mostrar si la Fed justifica el 85% de chances de suba en enero."
   },
   {
-   "titulo": "Crédito: alivio en el high yield, presión en los CCC",
-   "texto": "El spread del high yield total bajó a 3,55 puntos desde 3,77 en noviembre, pero los CCC siguen en 13,3 puntos, con rendimientos cerca de 18%. Con las tasas cortas en alza, conviene mirar en enero cómo salen las nuevas emisiones y si los más endeudados logran refinanciar."
+   "titulo": "Memoria: el ritmo de precios se desacelera",
+   "texto": "TrendForce proyecta que la DRAM suba 3% a 8% en el primer trimestre de 2027, contra 10% a 15% en el actual, y que la NAND baje 3% a 8%. Es el dato que explica la racha de siete bajas de Micron y la presión sobre Sandisk."
   },
   {
-   "titulo": "Chips y memoria: dos noticias para seguir en enero",
-   "texto": "El 1 de enero entra en vigor la ley que limita la venta de chips de IA avanzados a China, y China prometió represalias, por ejemplo con tierras raras. En memoria, la salida de CXMT de la lista del Pentágono puede sumar competencia en DRAM, mientras que la NAND depende de otra dinámica."
+   "titulo": "Dólar fuerte, oro y emergentes",
+   "texto": "El índice del dólar va a su mejor año desde 2015 y el oro a su peor desde 2013 (-17%). La deuda emergente en dólares rinde en promedio 7,11%, máximo en dos años, con un posible repunte de emisiones en enero."
   }
  ]
 }
