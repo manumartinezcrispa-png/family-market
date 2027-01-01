@@ -1,16 +1,48 @@
 {
- "actualizado": "2026-12-31T08:30:00-03:00",
- "resumen": "Wall Street cayó por tercer día (S&P 500 -0,84%) después de que las minutas de la Fed mostraran que casi todos esperan más subas de tasas en 2027, con el 10 años en 5,06%. En la noche bitcoin rebotó y superó los US$ 51.000 en el último día del año.",
+ "actualizado": "2027-01-01T08:45:00-03:00",
+ "resumen": "Wall Street cerró 2026 con cuatro bajas seguidas, pero el S&P 500 ganó 6,1% en el año. El último día el petróleo saltó 7% por Irán y el Tesoro a 10 años subió a 5,21%, el cierre de año más alto desde 1999; bitcoin terminó cerca de US$ 49.000, con -44%.",
  "items": [
   {
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "tipo": "mercado",
    "tickers": [],
-   "titulo": "Wall Street cae por tercer día tras las minutas de la Fed",
-   "texto": "El S&P 500 bajó 0,84% a 7.331 puntos, el Nasdaq 0,83% a 24.730 y el Dow 0,98% a 49.963, con los 11 sectores en rojo. El S&P borró así toda la suba de diciembre a un día de cerrar el año. Solo las de ciberseguridad se salvaron, varias en récord.",
+   "titulo": "Wall Street cierra 2026 con cuatro bajas seguidas, pero en alza",
+   "texto": "En la última rueda del año el S&P 500 cayó 0,9% a 7.266 puntos, el Nasdaq 0,96% y el Dow 0,88%, golpeados por la suba del petróleo y de las tasas. Aun así, el S&P gana 6,1% en 2026, el Nasdaq 5,4% y el Dow 3%, su año más flojo desde 2022. Las mineras de cobre volaron por un nuevo arancel de 15% que rige desde el 1 de enero.",
+   "fuente": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
+   "imagen": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd282cf569052a2a321cb828ed3cd217692fe33dc-6667x5000.jpg&w=1200&op=resize"
+  },
+  {
+   "fecha": "2026-12-31",
+   "tipo": "cuentas",
+   "tickers": [],
+   "tema": "Tasas",
+   "titulo": "Tasas: el 10 años salta a 5,21%, el cierre de año más alto desde 1999",
+   "texto": "El último día del año los bonos del Tesoro se vendieron fuerte: el 10 años subió unos 15 puntos básicos a 5,21%, el 2 años rozó 5% y el 30 años cerró en 5,59%. Pesaron el salto del petróleo por Irán, el arancel al cobre y la poca liquidez de fin de año; el mercado espera al menos dos subas más de la Fed hasta mediados de 2027. Cuando suben las tasas largas, bajan los precios de los bonos largos.",
+   "fuente": "Longbridge",
+   "url": "https://longbridge.com/en/news/310221448"
+  },
+  {
+   "fecha": "2026-12-31",
+   "tipo": "cuentas",
+   "tickers": [],
+   "tema": "Petróleo",
+   "titulo": "Petróleo: el Brent salta 7% a US$ 90 por temor a nuevos ataques a Irán",
+   "texto": "El crudo se disparó después de que la prensa de EE.UU. informara que Trump evalúa nuevos ataques contra Irán, con las negociaciones de paz estancadas. El Brent cerró en US$ 90,33 y el WTI en US$ 80,87, que termina el año con una suba cercana a 41%. Un petróleo más caro mejora los ingresos de las petroleras y suele sostener el precio de sus bonos.",
    "fuente": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/fc29ab2a9d2461b362712f5be029a94b97e79268f2494676917fe50b0ab69c33/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Fbe804b96-70de-4d3d-aa77-c7187b9e99a8"
+   "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-6-hitting-162956559.html",
+   "imagen": "https://s.yimg.com/lo/mysterio/api/baf97b7501a4fde074f4ccb9ba4dbd6de4544741c8287bed9b72cb3817b936ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_business_491%2Fba0737633ed1c2e68885a71cb3555fc7.jpg"
+  },
+  {
+   "fecha": "2026-12-31",
+   "tipo": "cuentas",
+   "tickers": [],
+   "tema": "Oro",
+   "titulo": "Oro: rebota el último día pero cierra su peor año desde 2013",
+   "texto": "El oro subió cerca de 1,5% el 31 de diciembre, a unos US$ 3.585, impulsado por la tensión con Irán, pero pierde alrededor de 17% en 2026 después de haber tocado más de US$ 5.600 en enero. Lo castigaron las tasas altas, la Fed dura y el dólar fuerte. Cuando baja el oro, las mineras suelen caer todavía más, porque sus ganancias dependen mucho del precio del metal.",
+   "fuente": "South China Morning Post",
+   "url": "https://scmp.com/business/commodities/article/3379770/gold-track-bumpy-2027-after-steepest-annual-decline-13-years",
+   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/30/79aedfdd-7817-4675-ad57-a6f62a4b93c8_a6e9de16.jpg?itok=j3f8TjjQ&v=1798606540"
   },
   {
    "fecha": "2026-12-31",
@@ -18,60 +50,48 @@
    "tickers": [
     "IBIT"
    ],
-   "titulo": "Bitcoin pega un salto y supera US$ 51.000 antes de fin de año",
-   "texto": "En la noche del miércoles bitcoin subió cerca de 6% en 24 horas y pasó los US$ 51.000, impulsado por cierres de posiciones bajistas en un mercado con poco volumen y por avances en una propuesta de seguridad cuántica. El miércoles, antes del rebote, el ETF IBIT había subido 0,7%.",
-   "fuente": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
-   "imagen": "https://cdn.sanity.io/images/s3y3vcno/production/4986a541013c7ffc0ad187f0a804ef65a99963f9-2144x1227.png?auto=format&fit=crop&crop=focalpoint&w=1200&h=675&q=75"
+   "titulo": "Bitcoin cierra 2026 con -44%: primera vez dos años seguidos en baja",
+   "texto": "Bitcoin terminó el año en torno a US$ 49.300 en Coinbase, 43,6% menos que a comienzos de 2026, después de haber caído 6,3% en 2025. Pesaron las subas de tasas de la Fed, salidas netas de US$ 7.300 millones de los ETF de bitcoin y el temor a que la computación cuántica vulnere su cifrado. El ETF IBIT cerró el 31/12 en US$ 27,86.",
+   "fuente": "Tilt",
+   "url": "https://tilt.now/news/story/2026-12-31-bitcoin-records-first-back-to-back-annual-losses-ever-with-0wqcvjfq0fukw0c7ei9b28egp"
   },
   {
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "tipo": "cartera",
    "tickers": [
     "NVDA"
    ],
-   "titulo": "Nvidia cae 2,5% y es la que más pierde entre las grandes",
-   "texto": "Nvidia cerró en US$ 136,67, la peor de las siete gigantes tecnológicas en la rueda. Pesaron las minutas de la Fed, que advirtieron sobre el costo de financiar la inversión en IA con tasas más altas, y la noticia de que Google planea fabricar casi tantos chips de IA como Nvidia en 2027.",
-   "fuente": "FX Leaders",
-   "url": "https://www.fxleaders.com/news/2026/12/31/top-big-tech-movers-nvidia-stock-google-ai-chips/",
-   "imagen": "https://dr46azxe5rdcu.cloudfront.net/wp-content/uploads/2026/12/30070303/FXL-NVIDIA-AI-Chips-Featured-scaled.webp"
+   "titulo": "Nvidia cierra el año con -28%, su primera baja anual desde 2022",
+   "texto": "Nvidia cayó 1,3% en la última rueda y cerró en US$ 134,85. En 2026 perdió 27,7% y en el último trimestre 41%, aun cuando el índice de semiconductores subió casi 32% en el año. Desde el 1 de enero rige la ley que limita la venta de chips de IA a China.",
+   "fuente": "TechFlow",
+   "url": "https://www.techflowpost.com/en-US/article/36514/us-stocks-jan-1-iran-oil-spike-stocks-fall-fourth-day-sp500-up-6-percent-2026-freeport-jumps",
+   "imagen": "https://upload.techflowpost.com/upload/images/ai/47a7cd7e-c289-43f0-bf70-e7157c61cb69.png"
   },
   {
-   "fecha": "2026-12-30",
-   "tipo": "cartera",
-   "tickers": [
-    "GOOG"
-   ],
-   "titulo": "Google apunta a fabricar tantos chips de IA como Nvidia en 2027",
-   "texto": "Según Reuters, Google espera que su producción de chips TPU iguale a la de Nvidia el año que viene, aunque un estudio todavía ve a Nvidia algo arriba. Meta habría alquilado gran parte de la capacidad de TPU de 2027 de un proyecto respaldado por Google. La acción clase C cerró en US$ 278,39 (-1,2%).",
-   "fuente": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/30/google-now-expects-to-build-as-many-ai-chips-as-nvidia-in-2027/"
-  },
-  {
-   "fecha": "2026-12-30",
-   "tipo": "cartera",
-   "tickers": [
-    "AVGO",
-    "ORCL"
-   ],
-   "titulo": "Broadcom le prestaría US$ 15.700 millones a Oracle para chips",
-   "texto": "Oracle habría conseguido financiación de Broadcom para comprar los chips propios de OpenAI y alquilarle esa capacidad. El acuerdo volvió a poner el foco en la dependencia de Oracle de OpenAI, que explica cerca de la mitad de sus contratos pendientes. Oracle cerró en US$ 113,41 (-1,6%) y Broadcom en US$ 393,69 (-1,1%).",
-   "fuente": "Benzinga",
-   "url": "https://www.benzinga.com/markets/tech/26/12/64509674/oracle-stock-slips-as-reported-15-7-billion-broadcom-deal-highlights-openai-exposure",
-   "imagen": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/30/Austin--Tx--Usa---Apr-11--2025-Oracle-Si.jpg"
-  },
-  {
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "tipo": "cartera",
    "tickers": [
     "MU",
     "SNDK"
    ],
-   "titulo": "Micron suma ocho bajas seguidas; Sandisk también cede",
-   "texto": "Micron cayó 2% y cerró en US$ 698,22, su racha negativa más larga desde 2015 y ya unos 43% debajo del máximo de junio. Pesan la ley que limita la venta de chips de IA a China desde el 1 de enero, la suba de tasas y la salida de la china CXMT de la lista negra del Pentágono. Sandisk bajó 1,1% a US$ 85,55.",
-   "fuente": "Benzinga",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64516709/micron-stock-slips-for-8th-straight-day-whats-going-on",
-   "imagen": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/30/Jakarta--December-17--2026-Micron-Techno.jpg"
+   "titulo": "Micron suma nueve bajas seguidas; Sandisk cierra el año +182%",
+   "texto": "Micron cayó 2,6% a US$ 680,03, su racha negativa más larga desde 2015, con cerca de 20% de baja en nueve ruedas por precios de memoria DRAM que se frenaron en diciembre y más competencia. Aun así sube 115% en el año. Sandisk bajó 2,1% a US$ 83,77: gana 182% en 2026, pero está 71% debajo de su máximo de junio.",
+   "fuente": "Invezz",
+   "url": "https://invezz.com/news/2026/12/31/micron-continues-to-fall-on-final-session-of-2026-can-2027-revive-its-fortunes/",
+   "imagen": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/09/micron-location-boise-idaho-site-03.jpg"
+  },
+  {
+   "fecha": "2026-12-31",
+   "tipo": "cartera",
+   "tickers": [
+    "ORCL",
+    "AVGO"
+   ],
+   "titulo": "Oracle cierra su peor año desde 2001; Broadcom también cede",
+   "texto": "Oracle bajó 1,3% a US$ 111,92, cuarta caída seguida, y pierde más de 40% en 2026. Preocupan el préstamo de hasta US$ 15.700 millones de Broadcom para comprar chips de OpenAI, su flujo de caja negativo y las dudas sobre los ingresos de OpenAI. Broadcom cayó 1,7% a US$ 386,85.",
+   "fuente": "Invezz",
+   "url": "https://invezz.com/news/2026/12/31/why-oracle-stock-is-down-today/",
+   "imagen": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/1794360133439.jpg"
   },
   {
    "fecha": "2026-12-30",
@@ -87,35 +107,14 @@
   },
   {
    "fecha": "2026-12-30",
-   "tipo": "cuentas",
-   "tickers": [],
-   "tema": "Tasas",
-   "titulo": "Tasas: la Fed anticipa más subas en 2027 y el 10 años sigue en 5,06%",
-   "texto": "Las minutas mostraron que casi todos los funcionarios ven riesgo de más inflación y esperan seguir subiendo tasas de a poco el año que viene; el mercado da 85% de chances a una suba en enero. El Tesoro a 10 años quedó en 5,06% y el 30 años subió a 5,47%. Cuando suben las tasas largas, bajan los precios de los bonos largos.",
-   "fuente": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/fc29ab2a9d2461b362712f5be029a94b97e79268f2494676917fe50b0ab69c33/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Fbe804b96-70de-4d3d-aa77-c7187b9e99a8"
-  },
-  {
-   "fecha": "2026-12-30",
-   "tipo": "cuentas",
-   "tickers": [],
-   "tema": "Petróleo",
-   "titulo": "Petróleo: el Brent cae 2,6% a US$ 87 por más inventarios en EE.UU.",
-   "texto": "Los inventarios de crudo de EE.UU. subieron 5 millones de barriles cuando se esperaba una baja, y el Brent cerró en US$ 87,03 y el WTI en US$ 76,36. Aun así, el Brent gana 43% en el año. Un crudo más barato reduce los ingresos de las petroleras y puede pesar sobre sus bonos, sobre todo los de menor calificación.",
-   "fuente": "Nation Thailand",
-   "url": "https://www.nationthailand.com/news/world/40075254",
-   "imagen": "https://media.nationthailand.com/uploads/images/md/2026/12/2M2DHC4OPzu6HitYCcYf.webp"
-  },
-  {
-   "fecha": "2026-12-30",
-   "tipo": "cuentas",
-   "tickers": [],
-   "tema": "Oro",
-   "titulo": "Oro: baja a US$ 3.528 y cierra su peor año desde 2013",
-   "texto": "El oro tocó su nivel más bajo desde el 25 de noviembre y pierde más de 17% en 2026, con cuatro meses seguidos en baja. Lo presionan el dólar fuerte y las subas de tasas que espera el mercado. Cuando baja el oro, las mineras suelen caer todavía más, porque sus ganancias dependen mucho del precio del metal.",
-   "fuente": "Tilt",
-   "url": "https://tilt.now/news/story/2026-12-30-gold-falls-to-3-528-40-and-heads-for-worst-year-since-2013-bc8fp3v9n5jyyq266eomscuas"
+   "tipo": "cartera",
+   "tickers": [
+    "GOOG"
+   ],
+   "titulo": "Google apunta a fabricar tantos chips de IA como Nvidia en 2027",
+   "texto": "Según Reuters, Google espera que su producción de chips TPU iguale a la de Nvidia el año que viene, aunque un estudio todavía ve a Nvidia algo arriba. Meta habría alquilado gran parte de la capacidad de TPU de 2027 de un proyecto respaldado por Google. La acción clase C cerró en US$ 278,39 (-1,2%).",
+   "fuente": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/30/google-now-expects-to-build-as-many-ai-chips-as-nvidia-in-2027/"
   },
   {
    "fecha": "2026-12-30",
@@ -162,16 +161,16 @@
  ],
  "agenda": [
   {
-   "fecha": "2026-12-31",
-   "evento": "Último día hábil del año en Wall Street"
-  },
-  {
    "fecha": "2027-01-01",
    "evento": "Año Nuevo: Wall Street cerrado"
   },
   {
    "fecha": "2027-01-01",
    "evento": "Rige la ley que limita la venta de chips de IA a China (NVDA, AVGO, MU)"
+  },
+  {
+   "fecha": "2027-01-01",
+   "evento": "Rige el arancel de 15% de EE.UU. al cobre refinado importado"
   },
   {
    "fecha": "2027-01-08",
@@ -196,20 +195,24 @@
   {
    "fecha": "2027-01-27",
    "evento": "Decisión de tasas de la Fed"
+  },
+  {
+   "fecha": "2027-02-04",
+   "evento": "Decisión de tasas del Banco de Inglaterra"
   }
  ],
  "ideas": [
   {
-   "titulo": "Tasas: la Fed confirma el sesgo de suba",
-   "texto": "Las minutas de diciembre muestran a casi todo el comité preocupado por la inflación y las proyecciones marcan dos o tres subas en 2027. Con el 10 años en 5,06% y el 30 años en 5,47%, los datos de empleo (8/1) e inflación (13/1) van a definir si se cumple el 85% de chances de suba en enero."
+   "titulo": "Tasas: 2027 arranca con el 10 años arriba de 5,2%",
+   "texto": "El Tesoro a 10 años cerró 2026 en 5,21% (arrancó el año cerca de 4,15%) y el 30 años en 5,59%; la tasa real a 10 años quedó cerca de 3%, la más alta desde 2008. El empleo (8/1) y la inflación (13/1) van a pesar en la reunión de la Fed del 27/1, donde el mercado espera otra suba."
   },
   {
-   "titulo": "Crédito: rendimientos más altos, pero con más riesgo",
-   "texto": "Según Guggenheim, los bonos corporativos de grado de inversión rinden en promedio 5,75% (90 puntos básicos más que a principios de año) y los high yield 8,1% (170 más). Esperan algunos defaults de empresas débiles al refinanciarse, aunque no una ola generalizada."
+   "titulo": "Crédito: rendimientos altos y defaults en aumento moderado",
+   "texto": "Según Morgan Stanley, a comienzos de diciembre los bonos high yield de EE.UU. rendían 8,7% y los europeos 6,8%, niveles altos en la historia. Espera que los defaults suban en 2027 sin superar mucho el promedio de largo plazo (cerca de 3%), con unos US$ 376.000 millones de vencimientos en dos años."
   },
   {
-   "titulo": "Quién financia la IA",
-   "texto": "El préstamo de hasta US$ 15.700 millones de Broadcom a Oracle muestra que los fabricantes de chips empiezan a financiar a sus clientes. OpenAI explica cerca de la mitad de los US$ 638.000 millones en contratos pendientes de Oracle, y las minutas de la Fed advirtieron que tasas más altas encarecen esa inversión."
+   "titulo": "Petróleo e inflación: el factor Irán",
+   "texto": "El Brent volvió a US$ 90 con la posibilidad de nuevos ataques a Irán y el WTI cerró 2026 con una suba cercana a 41%. Junto con el arancel de 15% al cobre, es uno de los motivos por los que el mercado ve más inflación y más subas de tasas en 2027."
   }
  ]
 }

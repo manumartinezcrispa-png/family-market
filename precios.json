@@ -1,14 +1,14 @@
 {
- "fecha": "2026-12-30",
- "fuente": "Cierres del 30/12 (IBIT del 29/12)",
+ "fecha": "2026-12-31",
+ "fuente": "Cierres del 31/12",
  "precios": {
-  "IBIT": 27.11,
-  "MU": 698.22,
-  "GOOG": 278.39,
-  "ORCL": 113.41,
-  "META": 705.19,
-  "SNDK": 85.55,
-  "AVGO": 393.69,
-  "NVDA": 136.67
+  "IBIT": 27.86,
+  "MU": 680.03,
+  "GOOG": 277.68,
+  "ORCL": 111.92,
+  "META": 703.13,
+  "SNDK": 83.77,
+  "AVGO": 386.85,
+  "NVDA": 134.85
  }
 }
